@@ -1,25 +1,13 @@
 {
  "version": 1,
  "chain": "main",
- "updated": 1796469925,
+ "updated": 1796471979,
  "start_height": 978243,
  "tip": {
-  "height": 978876,
-  "hash": "000000000000000000003dc24fb84193b0debd0c7328c2454a8dfe42a3342a1a"
+  "height": 978879,
+  "hash": "00000000000000000001d1bc679910c502158c5d345e8ecc0627b7b22a7ebccb"
  },
  "recent_blocks": [
-  [
-   978865,
-   "000000000000000000005648a49923ec5cf9ba5e20cf2a2417ff556f95c7bcc7"
-  ],
-  [
-   978866,
-   "00000000000000000001d8d9b18c061aa5eb7423354040614d971936d6e4c10e"
-  ],
-  [
-   978867,
-   "000000000000000000006baebce7d5752a9d5782e2019c33e85fe2fe7d4ae972"
-  ],
   [
    978868,
    "000000000000000000003530e2bb7cf3aa5f8e24f793bd1322cb5b2fdce085c0"
@@ -55,6 +43,18 @@
   [
    978876,
    "000000000000000000003dc24fb84193b0debd0c7328c2454a8dfe42a3342a1a"
+  ],
+  [
+   978877,
+   "00000000000000000000b8883c2631a1fd091d6b0b9872d3266876190444d5bd"
+  ],
+  [
+   978878,
+   "00000000000000000001e50d157045e344f0a54e9518bcec6dd6cb373719a7a6"
+  ],
+  [
+   978879,
+   "00000000000000000001d1bc679910c502158c5d345e8ecc0627b7b22a7ebccb"
   ]
  ],
  "entries": [
@@ -1053,6 +1053,54 @@
      59
     ]
    }
+  },
+  {
+   "id": "d71c6dc6766131b21fdae03bae114dec81f2fe534f923b71d5e45b9f7daa6287:funding:0",
+   "txid": "d71c6dc6766131b21fdae03bae114dec81f2fe534f923b71d5e45b9f7daa6287",
+   "kind": "funding",
+   "n": 0,
+   "mode": "segwit",
+   "layout": "p2wsh-pins",
+   "level": 80,
+   "D": [
+    56,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59
+   ],
+   "forgery_bits": 80.09,
+   "script_bytes": 1985,
+   "script_ops": 201,
+   "script_sha256": "89768c1220fbc199fc8eb685d4fb523f520cace9d9a6008f89432428931c51ff",
+   "height": 978852,
+   "block_hash": "00000000000000000000eb8da7cda67b9671c1bb189a51f1346521ebb86d255c",
+   "position": 1005,
+   "time": 1796457435,
+   "miner": {
+    "tag": "/Foundry USA Pool #dropgold/",
+    "pool": "Foundry USA"
+   },
+   "fee": 210,
+   "vsize": 210,
+   "fee_rate": 1.0,
+   "value": 546,
+   "out_value": 62954,
+   "spent_by": {
+    "txid": "966795e60385f5d6d87bf7a0941199afc6053cf2a5da2c83456c09e3abde01a1",
+    "input": 0,
+    "height": 978879
+   },
+   "derived": true,
+   "details": {},
+   "checks": {
+    "script_hash": true
+   },
+   "ok": true
   },
   {
    "id": "7dab5c1f61d22cf0c072d273b3750c9335ae0a40404cfb8f81885cec875af2bf:funding:0",
@@ -2227,6 +2275,77 @@
    "details": {
     "witness_items": 51,
     "witness_bytes": 3856,
+    "model": "accepted",
+    "arrangements": 120,
+    "cutoff": 120,
+    "forgery_bits_spend": 80.09,
+    "t_lengths": [
+     56,
+     59,
+     59,
+     59,
+     59,
+     59,
+     59,
+     59,
+     59
+    ]
+   }
+  },
+  {
+   "id": "966795e60385f5d6d87bf7a0941199afc6053cf2a5da2c83456c09e3abde01a1:spend:0",
+   "txid": "966795e60385f5d6d87bf7a0941199afc6053cf2a5da2c83456c09e3abde01a1",
+   "kind": "spend",
+   "n": 0,
+   "mode": "segwit",
+   "layout": "p2wsh-pins",
+   "level": 80,
+   "D": [
+    56,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59
+   ],
+   "forgery_bits": 80.09,
+   "script_bytes": 1985,
+   "script_ops": 201,
+   "script_sha256": "89768c1220fbc199fc8eb685d4fb523f520cace9d9a6008f89432428931c51ff",
+   "height": 978879,
+   "block_hash": "00000000000000000001d1bc679910c502158c5d345e8ecc0627b7b22a7ebccb",
+   "position": 1527,
+   "time": 1796471924,
+   "miner": {
+    "tag": "Mined by SecPoolv Z:4e",
+    "pool": "SECPOOL"
+   },
+   "fee": 1173,
+   "vsize": 1171,
+   "out_value": 61781,
+   "value": 546,
+   "fee_rate": 1.0,
+   "funding": {
+    "txid": "d71c6dc6766131b21fdae03bae114dec81f2fe534f923b71d5e45b9f7daa6287",
+    "vout": 0,
+    "height": 978852
+   },
+   "checks": {
+    "script_hash": true,
+    "relay": true,
+    "model": true,
+    "consensus": true,
+    "rebuilt": true,
+    "arrangements": true,
+    "t_lengths": true
+   },
+   "ok": true,
+   "details": {
+    "witness_items": 51,
+    "witness_bytes": 3855,
     "model": "accepted",
     "arrangements": 120,
     "cutoff": 120,
