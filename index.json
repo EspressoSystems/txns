@@ -1,17 +1,13 @@
 {
  "version": 1,
  "chain": "main",
- "updated": 1796553678,
+ "updated": 1796554514,
  "start_height": 978243,
  "tip": {
-  "height": 979000,
-  "hash": "00000000000000000000857132a68361a8be7753cfb5d65b38f5e6debf24fbd9"
+  "height": 979001,
+  "hash": "000000000000000000008070a02e58ad61c1f99886d00621e34a763c10ec5b42"
  },
  "recent_blocks": [
-  [
-   978989,
-   "0000000000000000000117954cd463fcc0e568c225c46dd6fd02cdd623ed5b49"
-  ],
   [
    978990,
    "0000000000000000000067554c704241de5e3b8fc202255a24196cdd3cb39ba9"
@@ -55,6 +51,10 @@
   [
    979000,
    "00000000000000000000857132a68361a8be7753cfb5d65b38f5e6debf24fbd9"
+  ],
+  [
+   979001,
+   "000000000000000000008070a02e58ad61c1f99886d00621e34a763c10ec5b42"
   ]
  ],
  "entries": [
@@ -23990,6 +23990,54 @@
    }
   },
   {
+   "id": "da36afcd05068b323bdbdc9daa1dec4e91e766359df3719bd5c35257b3ec732c:funding:0",
+   "txid": "da36afcd05068b323bdbdc9daa1dec4e91e766359df3719bd5c35257b3ec732c",
+   "kind": "funding",
+   "n": 0,
+   "mode": "segwit",
+   "layout": "p2wsh-pins",
+   "level": 80,
+   "D": [
+    56,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59
+   ],
+   "forgery_bits": 80.09,
+   "script_bytes": 1985,
+   "script_ops": 201,
+   "script_sha256": "50646079f71638ab08e9474cc8a25e4d4577995cf0d765adc0f4b072312532b2",
+   "height": 978998,
+   "block_hash": "000000000000000000019647306ee179f54282f7312b6eff816f7a999beca8a1",
+   "position": 1697,
+   "time": 1796552911,
+   "miner": {
+    "tag": "k| MARA Made in USA |v05",
+    "pool": "MARA Pool"
+   },
+   "fee": 346,
+   "vsize": 182,
+   "fee_rate": 1.9,
+   "value": 5000,
+   "out_value": 5000,
+   "spent_by": {
+    "txid": "7ef34b1765e72e44b991100c8f76fbcb0ac7bd5a90a2a1fe1d5ab1dc2ae3e700",
+    "input": 0,
+    "height": 979001
+   },
+   "derived": true,
+   "details": {},
+   "checks": {
+    "script_hash": true
+   },
+   "ok": true
+  },
+  {
    "id": "f880157a3b95f4072d02c3570bf20d714ba189455706ffbdd075570d6ee36636:funding:0",
    "txid": "f880157a3b95f4072d02c3570bf20d714ba189455706ffbdd075570d6ee36636",
    "kind": "funding",
@@ -26844,6 +26892,77 @@
    "fee_rate": 2.0,
    "funding": {
     "txid": "f880157a3b95f4072d02c3570bf20d714ba189455706ffbdd075570d6ee36636",
+    "vout": 0,
+    "height": 978998
+   },
+   "checks": {
+    "script_hash": true,
+    "relay": true,
+    "model": true,
+    "consensus": true,
+    "rebuilt": true,
+    "arrangements": true,
+    "t_lengths": true
+   },
+   "ok": true,
+   "details": {
+    "witness_items": 51,
+    "witness_bytes": 3856,
+    "model": "accepted",
+    "arrangements": 120,
+    "cutoff": 120,
+    "forgery_bits_spend": 80.09,
+    "t_lengths": [
+     56,
+     59,
+     59,
+     59,
+     59,
+     59,
+     59,
+     59,
+     59
+    ]
+   }
+  },
+  {
+   "id": "7ef34b1765e72e44b991100c8f76fbcb0ac7bd5a90a2a1fe1d5ab1dc2ae3e700:spend:0",
+   "txid": "7ef34b1765e72e44b991100c8f76fbcb0ac7bd5a90a2a1fe1d5ab1dc2ae3e700",
+   "kind": "spend",
+   "n": 0,
+   "mode": "segwit",
+   "layout": "p2wsh-pins",
+   "level": 80,
+   "D": [
+    56,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59
+   ],
+   "forgery_bits": 80.09,
+   "script_bytes": 1985,
+   "script_ops": 201,
+   "script_sha256": "50646079f71638ab08e9474cc8a25e4d4577995cf0d765adc0f4b072312532b2",
+   "height": 979001,
+   "block_hash": "000000000000000000008070a02e58ad61c1f99886d00621e34a763c10ec5b42",
+   "position": 1964,
+   "time": 1796554134,
+   "miner": {
+    "tag": "k| MARA Made in USA |v05",
+    "pool": "MARA Pool"
+   },
+   "fee": 1073,
+   "vsize": 1072,
+   "out_value": 3927,
+   "value": 5000,
+   "fee_rate": 1.0,
+   "funding": {
+    "txid": "da36afcd05068b323bdbdc9daa1dec4e91e766359df3719bd5c35257b3ec732c",
     "vout": 0,
     "height": 978998
    },
