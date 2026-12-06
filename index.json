@@ -1,29 +1,13 @@
 {
  "version": 1,
  "chain": "main",
- "updated": 1796523590,
+ "updated": 1796525817,
  "start_height": 978243,
  "tip": {
-  "height": 978955,
-  "hash": "00000000000000000000a05947be01dd6bc49952ef7a308a5b82702b474b7762"
+  "height": 978959,
+  "hash": "00000000000000000001dc98737b29c470810baf809b94123bbd4e647efa52e8"
  },
  "recent_blocks": [
-  [
-   978944,
-   "0000000000000000000149954d8a33ee5b76972443c601292bbd00627e7263ca"
-  ],
-  [
-   978945,
-   "00000000000000000001cbd54082b2d6d0b7e74c611b320dd7bcde807bde1d5f"
-  ],
-  [
-   978946,
-   "0000000000000000000126c396da1f7513224b99b3fdf284f5be95b5c4b1095e"
-  ],
-  [
-   978947,
-   "0000000000000000000134cb807262101cb07cc6e364cd9384804796277f9173"
-  ],
   [
    978948,
    "00000000000000000000df56b674833216252a005e96ca44ad59fc1fa1bf5453"
@@ -55,6 +39,22 @@
   [
    978955,
    "00000000000000000000a05947be01dd6bc49952ef7a308a5b82702b474b7762"
+  ],
+  [
+   978956,
+   "000000000000000000007fef57ea3f38cabb40561f1c7ba6b376cddfaed51b75"
+  ],
+  [
+   978957,
+   "000000000000000000017f79b70a8d632ad19e496b8ac47ca1195bebec7189a0"
+  ],
+  [
+   978958,
+   "00000000000000000001e61f281c11d8e02326a8e6cd57049fe8aff42bc79dee"
+  ],
+  [
+   978959,
+   "00000000000000000001dc98737b29c470810baf809b94123bbd4e647efa52e8"
   ]
  ],
  "entries": [
@@ -3542,6 +3542,125 @@
     "forgery_bits_spend": 80.09,
     "t_lengths": [
      56,
+     59,
+     59,
+     59,
+     59,
+     59,
+     59,
+     59,
+     59
+    ]
+   }
+  },
+  {
+   "id": "45c7beaccb49d0bb63608f7a1d45d9e191c72dc6d0813a9ce1c2321ab384f9d2:funding:0",
+   "txid": "45c7beaccb49d0bb63608f7a1d45d9e191c72dc6d0813a9ce1c2321ab384f9d2",
+   "kind": "funding",
+   "n": 0,
+   "mode": "segwit",
+   "layout": "p2wsh-pins",
+   "level": 72,
+   "D": [
+    57,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59
+   ],
+   "forgery_bits": 72.09,
+   "script_bytes": 1985,
+   "script_ops": 201,
+   "script_sha256": "b8977cee9026f65dade6b9c490414889ef69ea03e2bfc9728652f361464da1df",
+   "height": 978957,
+   "block_hash": "000000000000000000017f79b70a8d632ad19e496b8ac47ca1195bebec7189a0",
+   "position": 442,
+   "time": 1796524828,
+   "miner": {
+    "tag": "Mined by AntPool906<",
+    "pool": "AntPool"
+   },
+   "fee": 212,
+   "vsize": 189,
+   "fee_rate": 1.12,
+   "value": 17866,
+   "out_value": 17866,
+   "spent_by": {
+    "txid": "28968c13bb8b774b37125fb3805c62f81e406d366b1f4a09466c29059ce9e2fd",
+    "input": 0,
+    "height": 978959
+   },
+   "derived": true,
+   "details": {},
+   "checks": {
+    "script_hash": true
+   },
+   "ok": true
+  },
+  {
+   "id": "28968c13bb8b774b37125fb3805c62f81e406d366b1f4a09466c29059ce9e2fd:spend:0",
+   "txid": "28968c13bb8b774b37125fb3805c62f81e406d366b1f4a09466c29059ce9e2fd",
+   "kind": "spend",
+   "n": 0,
+   "mode": "segwit",
+   "layout": "p2wsh-pins",
+   "level": 72,
+   "D": [
+    57,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59
+   ],
+   "forgery_bits": 72.09,
+   "script_bytes": 1985,
+   "script_ops": 201,
+   "script_sha256": "b8977cee9026f65dade6b9c490414889ef69ea03e2bfc9728652f361464da1df",
+   "height": 978959,
+   "block_hash": "00000000000000000001dc98737b29c470810baf809b94123bbd4e647efa52e8",
+   "position": 448,
+   "time": 1796525432,
+   "miner": {
+    "tag": "Mined by AntPool",
+    "pool": "AntPool"
+   },
+   "fee": 2454,
+   "vsize": 1061,
+   "out_value": 15412,
+   "value": 17866,
+   "fee_rate": 2.31,
+   "funding": {
+    "txid": "45c7beaccb49d0bb63608f7a1d45d9e191c72dc6d0813a9ce1c2321ab384f9d2",
+    "vout": 0,
+    "height": 978957
+   },
+   "checks": {
+    "script_hash": true,
+    "relay": true,
+    "model": true,
+    "consensus": true,
+    "rebuilt": true,
+    "arrangements": true,
+    "t_lengths": true
+   },
+   "ok": true,
+   "details": {
+    "witness_items": 51,
+    "witness_bytes": 3857,
+    "model": "accepted",
+    "arrangements": 120,
+    "cutoff": 120,
+    "forgery_bits_spend": 72.09,
+    "t_lengths": [
+     57,
      59,
      59,
      59,
