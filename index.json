@@ -1,17 +1,13 @@
 {
  "version": 1,
  "chain": "main",
- "updated": 1796553184,
+ "updated": 1796553678,
  "start_height": 978243,
  "tip": {
-  "height": 978999,
-  "hash": "0000000000000000000046e454b020c93b89da3c4afeab2412d07363ca94d365"
+  "height": 979000,
+  "hash": "00000000000000000000857132a68361a8be7753cfb5d65b38f5e6debf24fbd9"
  },
  "recent_blocks": [
-  [
-   978988,
-   "000000000000000000015e11bb381eb60b75b710d7c7b8a73bd287dd2b91f6af"
-  ],
   [
    978989,
    "0000000000000000000117954cd463fcc0e568c225c46dd6fd02cdd623ed5b49"
@@ -55,6 +51,10 @@
   [
    978999,
    "0000000000000000000046e454b020c93b89da3c4afeab2412d07363ca94d365"
+  ],
+  [
+   979000,
+   "00000000000000000000857132a68361a8be7753cfb5d65b38f5e6debf24fbd9"
   ]
  ],
  "entries": [
@@ -23990,6 +23990,54 @@
    }
   },
   {
+   "id": "f880157a3b95f4072d02c3570bf20d714ba189455706ffbdd075570d6ee36636:funding:0",
+   "txid": "f880157a3b95f4072d02c3570bf20d714ba189455706ffbdd075570d6ee36636",
+   "kind": "funding",
+   "n": 0,
+   "mode": "segwit",
+   "layout": "p2wsh-pins",
+   "level": 80,
+   "D": [
+    56,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59
+   ],
+   "forgery_bits": 80.09,
+   "script_bytes": 1985,
+   "script_ops": 201,
+   "script_sha256": "d702220c0fe10983c60d1853d9a7497d33258fb77723cd1d287a98d4e08355ce",
+   "height": 978998,
+   "block_hash": "000000000000000000019647306ee179f54282f7312b6eff816f7a999beca8a1",
+   "position": 1910,
+   "time": 1796552911,
+   "miner": {
+    "tag": "k| MARA Made in USA |v05",
+    "pool": "MARA Pool"
+   },
+   "fee": 201,
+   "vsize": 154,
+   "fee_rate": 1.31,
+   "value": 10000,
+   "out_value": 662594,
+   "spent_by": {
+    "txid": "a9701491bac171a7d64c436326483a0d3b99521575fcc6b4a28ca297d45aef92",
+    "input": 0,
+    "height": 979000
+   },
+   "derived": true,
+   "details": {},
+   "checks": {
+    "script_hash": true
+   },
+   "ok": true
+  },
+  {
    "id": "f469420e42003f50bc4bdc4bb4cee4ecc53f4766c3308a2d09b6d31c7efe9d34:spend:0",
    "txid": "f469420e42003f50bc4bdc4bb4cee4ecc53f4766c3308a2d09b6d31c7efe9d34",
    "kind": "spend",
@@ -26741,6 +26789,77 @@
    "details": {
     "witness_items": 51,
     "witness_bytes": 3855,
+    "model": "accepted",
+    "arrangements": 120,
+    "cutoff": 120,
+    "forgery_bits_spend": 80.09,
+    "t_lengths": [
+     56,
+     59,
+     59,
+     59,
+     59,
+     59,
+     59,
+     59,
+     59
+    ]
+   }
+  },
+  {
+   "id": "a9701491bac171a7d64c436326483a0d3b99521575fcc6b4a28ca297d45aef92:spend:0",
+   "txid": "a9701491bac171a7d64c436326483a0d3b99521575fcc6b4a28ca297d45aef92",
+   "kind": "spend",
+   "n": 0,
+   "mode": "segwit",
+   "layout": "p2wsh-pins",
+   "level": 80,
+   "D": [
+    56,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59
+   ],
+   "forgery_bits": 80.09,
+   "script_bytes": 1985,
+   "script_ops": 201,
+   "script_sha256": "d702220c0fe10983c60d1853d9a7497d33258fb77723cd1d287a98d4e08355ce",
+   "height": 979000,
+   "block_hash": "00000000000000000000857132a68361a8be7753cfb5d65b38f5e6debf24fbd9",
+   "position": 413,
+   "time": 1796553333,
+   "miner": {
+    "tag": "/ViaBTC/Mined by 1725at/, N,Sc$ +U`U",
+    "pool": "ViaBTC"
+   },
+   "fee": 2146,
+   "vsize": 1072,
+   "out_value": 7854,
+   "value": 10000,
+   "fee_rate": 2.0,
+   "funding": {
+    "txid": "f880157a3b95f4072d02c3570bf20d714ba189455706ffbdd075570d6ee36636",
+    "vout": 0,
+    "height": 978998
+   },
+   "checks": {
+    "script_hash": true,
+    "relay": true,
+    "model": true,
+    "consensus": true,
+    "rebuilt": true,
+    "arrangements": true,
+    "t_lengths": true
+   },
+   "ok": true,
+   "details": {
+    "witness_items": 51,
+    "witness_bytes": 3856,
     "model": "accepted",
     "arrangements": 120,
     "cutoff": 120,
