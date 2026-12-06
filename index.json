@@ -1,37 +1,13 @@
 {
  "version": 1,
  "chain": "main",
- "updated": 1796567172,
+ "updated": 1796571017,
  "start_height": 978243,
  "tip": {
-  "height": 979022,
-  "hash": "0000000000000000000108447074af7b08712444eb5f316873096065b7d26172"
+  "height": 979028,
+  "hash": "000000000000000000013744b325a11dc2f1e4005cae71f98912d419ba321948"
  },
  "recent_blocks": [
-  [
-   979011,
-   "000000000000000000002d1c39cd11460cd0e703e721b2863bc06d035fed1403"
-  ],
-  [
-   979012,
-   "000000000000000000004e403883602bd98e0303cda7413692f8b3b2f8fa98c9"
-  ],
-  [
-   979013,
-   "000000000000000000015042188faaab9fb18f826a592565a64f327ed671e4f5"
-  ],
-  [
-   979014,
-   "0000000000000000000115046296166dc8fb818b3c87176959351bf84ce8e303"
-  ],
-  [
-   979015,
-   "00000000000000000000b236f732a26a33464ae0e1a7303946a588923fd0e3af"
-  ],
-  [
-   979016,
-   "00000000000000000001cdb69227bafc600399b9db8600a0ff48f83f715455f4"
-  ],
   [
    979017,
    "00000000000000000001c9915eeba86ebb8fe14abb0c49dfa9817a9b901f9cb8"
@@ -55,6 +31,30 @@
   [
    979022,
    "0000000000000000000108447074af7b08712444eb5f316873096065b7d26172"
+  ],
+  [
+   979023,
+   "000000000000000000003b9fd66db0a7f2ae42c55c8cf04e3777893f18d2db5c"
+  ],
+  [
+   979024,
+   "00000000000000000001906b4f37876fc5af58380fe8112cc35e23dd34df25f9"
+  ],
+  [
+   979025,
+   "00000000000000000000bf4a8cafa69fd07b102d48fcc5a5901a38ed0aa306ac"
+  ],
+  [
+   979026,
+   "000000000000000000018a6c24e9e583a54bc29215a0190a3d8a3ac0754b6aa0"
+  ],
+  [
+   979027,
+   "000000000000000000002df9fb316334b3aeede51f556354c3467e38f7d42aff"
+  ],
+  [
+   979028,
+   "000000000000000000013744b325a11dc2f1e4005cae71f98912d419ba321948"
   ]
  ],
  "entries": [
@@ -7715,6 +7715,54 @@
     "txid": "497794f3ae294788447b960896c442b0039bc6e13e5863e80ef7fdf3f0a1b1af",
     "input": 0,
     "height": 978997
+   },
+   "derived": true,
+   "details": {},
+   "checks": {
+    "script_hash": true
+   },
+   "ok": true
+  },
+  {
+   "id": "f21ee8c09f7540b479a673eb5ed1440de2db1e66bb003d1bf7fe7459385ef9a4:funding:23",
+   "txid": "f21ee8c09f7540b479a673eb5ed1440de2db1e66bb003d1bf7fe7459385ef9a4",
+   "kind": "funding",
+   "n": 23,
+   "mode": "segwit",
+   "layout": "p2wsh-pins",
+   "level": 80,
+   "D": [
+    56,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59
+   ],
+   "forgery_bits": 80.09,
+   "script_bytes": 1985,
+   "script_ops": 201,
+   "script_sha256": "a391539f43d46a67247f0170b6d4bc9a971078bf5726416dc72f7961c604db38",
+   "height": 978979,
+   "block_hash": "00000000000000000001401f6348e91845f483aca11ec559c717ef6cde54636c",
+   "position": 80,
+   "time": 1796537048,
+   "miner": {
+    "tag": "/ViaBTC/Mined by brt2/,",
+    "pool": "ViaBTC"
+   },
+   "fee": 27193,
+   "vsize": 3380,
+   "fee_rate": 8.05,
+   "value": 4000,
+   "out_value": 96000,
+   "spent_by": {
+    "txid": "00837558c7e37ccc30d4a00d0bb1a19ed6ea7326a6f49061093e90b36065bc3d",
+    "input": 0,
+    "height": 979027
    },
    "derived": true,
    "details": {},
@@ -31144,6 +31192,77 @@
    "details": {
     "witness_items": 51,
     "witness_bytes": 3855,
+    "model": "accepted",
+    "arrangements": 120,
+    "cutoff": 120,
+    "forgery_bits_spend": 80.09,
+    "t_lengths": [
+     56,
+     59,
+     59,
+     59,
+     59,
+     59,
+     59,
+     59,
+     59
+    ]
+   }
+  },
+  {
+   "id": "00837558c7e37ccc30d4a00d0bb1a19ed6ea7326a6f49061093e90b36065bc3d:spend:0",
+   "txid": "00837558c7e37ccc30d4a00d0bb1a19ed6ea7326a6f49061093e90b36065bc3d",
+   "kind": "spend",
+   "n": 0,
+   "mode": "segwit",
+   "layout": "p2wsh-pins",
+   "level": 80,
+   "D": [
+    56,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59
+   ],
+   "forgery_bits": 80.09,
+   "script_bytes": 1985,
+   "script_ops": 201,
+   "script_sha256": "a391539f43d46a67247f0170b6d4bc9a971078bf5726416dc72f7961c604db38",
+   "height": 979027,
+   "block_hash": "000000000000000000002df9fb316334b3aeede51f556354c3467e38f7d42aff",
+   "position": 2517,
+   "time": 1796570548,
+   "miner": {
+    "tag": "/F2Pool/e",
+    "pool": "F2Pool"
+   },
+   "fee": 3000,
+   "vsize": 1072,
+   "out_value": 1000,
+   "value": 4000,
+   "fee_rate": 2.8,
+   "funding": {
+    "txid": "f21ee8c09f7540b479a673eb5ed1440de2db1e66bb003d1bf7fe7459385ef9a4",
+    "vout": 23,
+    "height": 978979
+   },
+   "checks": {
+    "script_hash": true,
+    "relay": true,
+    "model": true,
+    "consensus": true,
+    "rebuilt": true,
+    "arrangements": true,
+    "t_lengths": true
+   },
+   "ok": true,
+   "details": {
+    "witness_items": 51,
+    "witness_bytes": 3856,
     "model": "accepted",
     "arrangements": 120,
     "cutoff": 120,
