@@ -1,21 +1,13 @@
 {
  "version": 1,
  "chain": "main",
- "updated": 1796622713,
+ "updated": 1796623192,
  "start_height": 978243,
  "tip": {
-  "height": 979122,
-  "hash": "0000000000000000000131f135cac2591c3cf8177dc1307bb7d59522308b0229"
+  "height": 979124,
+  "hash": "0000000000000000000100bc8f44db5aed62a51885c2c4d8765b0b97e8152bf5"
  },
  "recent_blocks": [
-  [
-   979111,
-   "000000000000000000011bd8af9d8611c4785e22443a51bc5800744c9567bc2f"
-  ],
-  [
-   979112,
-   "00000000000000000001ef7fa8c837a673520de99f4d9fa8cfd51c8a533fa97c"
-  ],
   [
    979113,
    "00000000000000000001ef2ab78c6f8977d22b862d2101952f21ef1286d344d8"
@@ -55,6 +47,14 @@
   [
    979122,
    "0000000000000000000131f135cac2591c3cf8177dc1307bb7d59522308b0229"
+  ],
+  [
+   979123,
+   "000000000000000000016acdb15814477ee2d3f9778f58f55b254af029adef1c"
+  ],
+  [
+   979124,
+   "0000000000000000000100bc8f44db5aed62a51885c2c4d8765b0b97e8152bf5"
   ]
  ],
  "entries": [
@@ -3172,6 +3172,54 @@
      59
     ]
    }
+  },
+  {
+   "id": "76685b39687cb8d2dd9fbb743331ea367413620d2581f8c37795a9ae808335ea:funding:0",
+   "txid": "76685b39687cb8d2dd9fbb743331ea367413620d2581f8c37795a9ae808335ea",
+   "kind": "funding",
+   "n": 0,
+   "mode": "segwit",
+   "layout": "p2wsh-pins",
+   "level": 80,
+   "D": [
+    56,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59
+   ],
+   "forgery_bits": 80.09,
+   "script_bytes": 1985,
+   "script_ops": 201,
+   "script_sha256": "475a780ec01fe522eaa14d9fa8977549d7e87513ff332c3b477d2c41c329166a",
+   "height": 978918,
+   "block_hash": "00000000000000000001b148707e575c2a360b65d797a8785d413aeaca6b2c36",
+   "position": 1907,
+   "time": 1796496227,
+   "miner": {
+    "tag": "Mined by Luxor",
+    "pool": "Luxor"
+   },
+   "fee": 463,
+   "vsize": 154,
+   "fee_rate": 3.01,
+   "value": 39678,
+   "out_value": 2839547,
+   "spent_by": {
+    "txid": "67ecc886de764ff32c9c4479ac2ba04cb81f65263583d3d85a0bbae45218b9fe",
+    "input": 0,
+    "height": 979123
+   },
+   "derived": true,
+   "details": {},
+   "checks": {
+    "script_hash": true
+   },
+   "ok": true
   },
   {
    "id": "855dff0d5a98109e8ffa8fc47c26b04d290b6c4e655425532d29789f265b6ff4:funding:0",
@@ -48858,6 +48906,77 @@
     "txid": "481c11599d3661f83f066b50ab34519befc0d33cf912409abce4afeb90afc372",
     "vout": 0,
     "height": 979115
+   },
+   "checks": {
+    "script_hash": true,
+    "relay": true,
+    "model": true,
+    "consensus": true,
+    "rebuilt": true,
+    "arrangements": true,
+    "t_lengths": true
+   },
+   "ok": true,
+   "details": {
+    "witness_items": 51,
+    "witness_bytes": 3856,
+    "model": "accepted",
+    "arrangements": 120,
+    "cutoff": 120,
+    "forgery_bits_spend": 80.09,
+    "t_lengths": [
+     56,
+     59,
+     59,
+     59,
+     59,
+     59,
+     59,
+     59,
+     59
+    ]
+   }
+  },
+  {
+   "id": "67ecc886de764ff32c9c4479ac2ba04cb81f65263583d3d85a0bbae45218b9fe:spend:0",
+   "txid": "67ecc886de764ff32c9c4479ac2ba04cb81f65263583d3d85a0bbae45218b9fe",
+   "kind": "spend",
+   "n": 0,
+   "mode": "segwit",
+   "layout": "p2wsh-pins",
+   "level": 80,
+   "D": [
+    56,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59
+   ],
+   "forgery_bits": 80.09,
+   "script_bytes": 1985,
+   "script_ops": 201,
+   "script_sha256": "475a780ec01fe522eaa14d9fa8977549d7e87513ff332c3b477d2c41c329166a",
+   "height": 979123,
+   "block_hash": "000000000000000000016acdb15814477ee2d3f9778f58f55b254af029adef1c",
+   "position": 919,
+   "time": 1796623065,
+   "miner": {
+    "tag": "/F2Pool/f",
+    "pool": "F2Pool"
+   },
+   "fee": 1061,
+   "vsize": 1060,
+   "out_value": 38617,
+   "value": 39678,
+   "fee_rate": 1.0,
+   "funding": {
+    "txid": "76685b39687cb8d2dd9fbb743331ea367413620d2581f8c37795a9ae808335ea",
+    "vout": 0,
+    "height": 978918
    },
    "checks": {
     "script_hash": true,
