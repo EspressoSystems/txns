@@ -1,25 +1,13 @@
 {
  "version": 1,
  "chain": "main",
- "updated": 1796768359,
+ "updated": 1796770341,
  "start_height": 978243,
  "tip": {
-  "height": 979343,
-  "hash": "00000000000000000000c7a0f616441e486fb77f0d1fa26dc4bef4d280465cdf"
+  "height": 979346,
+  "hash": "0000000000000000000006613eaa88b344ba4b694a48477657fcff1bd9c00461"
  },
  "recent_blocks": [
-  [
-   979332,
-   "0000000000000000000179d0c49409f87e6564a7d39194f80ddb5bd329049471"
-  ],
-  [
-   979333,
-   "0000000000000000000181af021f82a9f60cfb907945e92180c68a468ac7ceca"
-  ],
-  [
-   979334,
-   "00000000000000000000c1841ca3ce02cb9dda746e69fc782fb183d587901d6a"
-  ],
   [
    979335,
    "00000000000000000000bbff6c2534b9421b5aff3f20825f47ff8c0e6810d3ba"
@@ -55,6 +43,18 @@
   [
    979343,
    "00000000000000000000c7a0f616441e486fb77f0d1fa26dc4bef4d280465cdf"
+  ],
+  [
+   979344,
+   "0000000000000000000139aa4bd6d96e5bb58686894fd7264f5cc7acef368e2b"
+  ],
+  [
+   979345,
+   "000000000000000000003a08c89b5b15c7e4c615751b9a096636548570432e35"
+  ],
+  [
+   979346,
+   "0000000000000000000006613eaa88b344ba4b694a48477657fcff1bd9c00461"
   ]
  ],
  "entries": [
@@ -126505,6 +126505,54 @@
     "txid": "db6562ca48fa7ee2c8630e464577f75df1959eec012d09d045558c91fce8eb2a",
     "input": 0,
     "height": 979272
+   },
+   "derived": true,
+   "details": {},
+   "checks": {
+    "script_hash": true
+   },
+   "ok": true
+  },
+  {
+   "id": "a2adc5122b89937674749d8c90deef04475622bf7f388613c54a8fc6d3a58af3:funding:0",
+   "txid": "a2adc5122b89937674749d8c90deef04475622bf7f388613c54a8fc6d3a58af3",
+   "kind": "funding",
+   "n": 0,
+   "mode": "segwit",
+   "layout": "p2wsh-pins",
+   "level": 80,
+   "D": [
+    56,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59
+   ],
+   "forgery_bits": 80.09,
+   "script_bytes": 1985,
+   "script_ops": 201,
+   "script_sha256": "58b6aede43c132b5737ce4e3f712fe8699ad2ad997ef2ae2474651412458c0a7",
+   "height": 979104,
+   "block_hash": "00000000000000000001e3c51ea21bd02d3a7a655281acdb70068c15d5aa42d8",
+   "position": 985,
+   "time": 1796613105,
+   "miner": {
+    "tag": "Mined by AntPool > mm+l F\\{v",
+    "pool": "AntPool"
+   },
+   "fee": 482,
+   "vsize": 241,
+   "fee_rate": 2.0,
+   "value": 5000,
+   "out_value": 5000,
+   "spent_by": {
+    "txid": "5ac588aa486a6e1db3f97db75f0f65e5b791ae6590504f3bc78a41f7f29c651f",
+    "input": 0,
+    "height": 979346
    },
    "derived": true,
    "details": {},
@@ -340485,6 +340533,77 @@
    "details": {
     "witness_items": 51,
     "witness_bytes": 3854,
+    "model": "accepted",
+    "arrangements": 120,
+    "cutoff": 120,
+    "forgery_bits_spend": 80.09,
+    "t_lengths": [
+     56,
+     59,
+     59,
+     59,
+     59,
+     59,
+     59,
+     59,
+     59
+    ]
+   }
+  },
+  {
+   "id": "5ac588aa486a6e1db3f97db75f0f65e5b791ae6590504f3bc78a41f7f29c651f:spend:0",
+   "txid": "5ac588aa486a6e1db3f97db75f0f65e5b791ae6590504f3bc78a41f7f29c651f",
+   "kind": "spend",
+   "n": 0,
+   "mode": "segwit",
+   "layout": "p2wsh-pins",
+   "level": 80,
+   "D": [
+    56,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59
+   ],
+   "forgery_bits": 80.09,
+   "script_bytes": 1985,
+   "script_ops": 201,
+   "script_sha256": "58b6aede43c132b5737ce4e3f712fe8699ad2ad997ef2ae2474651412458c0a7",
+   "height": 979346,
+   "block_hash": "0000000000000000000006613eaa88b344ba4b694a48477657fcff1bd9c00461",
+   "position": 1792,
+   "time": 1796769879,
+   "miner": {
+    "tag": "/ViaBTC/,",
+    "pool": "ViaBTC"
+   },
+   "fee": 3219,
+   "vsize": 1072,
+   "out_value": 1781,
+   "value": 5000,
+   "fee_rate": 3.0,
+   "funding": {
+    "txid": "a2adc5122b89937674749d8c90deef04475622bf7f388613c54a8fc6d3a58af3",
+    "vout": 0,
+    "height": 979104
+   },
+   "checks": {
+    "script_hash": true,
+    "relay": true,
+    "model": true,
+    "consensus": true,
+    "rebuilt": true,
+    "arrangements": true,
+    "t_lengths": true
+   },
+   "ok": true,
+   "details": {
+    "witness_items": 51,
+    "witness_bytes": 3855,
     "model": "accepted",
     "arrangements": 120,
     "cutoff": 120,
