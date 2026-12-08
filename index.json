@@ -1,29 +1,13 @@
 {
  "version": 1,
  "chain": "main",
- "updated": 1796689652,
+ "updated": 1796691973,
  "start_height": 978243,
  "tip": {
-  "height": 979217,
-  "hash": "0000000000000000000102f7a2660011086afbc5d84f71b0d1c1a9ad63e0d38a"
+  "height": 979221,
+  "hash": "000000000000000000015992e121aa055a60c9376828a766750a7ddfb47de40b"
  },
  "recent_blocks": [
-  [
-   979206,
-   "000000000000000000014f3e8b9adb83b1df020918b864ee37ae6d22e6fa21d2"
-  ],
-  [
-   979207,
-   "00000000000000000001321813fe4dcfdd7f9f69cdd712e2e463c4544f7897c5"
-  ],
-  [
-   979208,
-   "000000000000000000008bea37d3c1a65307105060debc373705b62a895c8e52"
-  ],
-  [
-   979209,
-   "000000000000000000003c17f8abde045b6846a58e453c1f60cc6a55d0da7be7"
-  ],
   [
    979210,
    "00000000000000000000b7c41cea672a58e8a177ddbc1b417f1a08f85df87705"
@@ -55,6 +39,22 @@
   [
    979217,
    "0000000000000000000102f7a2660011086afbc5d84f71b0d1c1a9ad63e0d38a"
+  ],
+  [
+   979218,
+   "00000000000000000001307bb8fc4984f36c51a2839f57e6783bac8bafe4d836"
+  ],
+  [
+   979219,
+   "000000000000000000000f5d590733a8d897853fd757c68812bced085086cba3"
+  ],
+  [
+   979220,
+   "00000000000000000000513b3ff7e464acb89257caa2afad72bd929b95803831"
+  ],
+  [
+   979221,
+   "000000000000000000015992e121aa055a60c9376828a766750a7ddfb47de40b"
   ]
  ],
  "entries": [
@@ -65265,6 +65265,54 @@
    }
   },
   {
+   "id": "fde67342ec7bea5de7346e95b0c50c28ad45937c4353f40e6ac3818b7cc72a1b:funding:1",
+   "txid": "fde67342ec7bea5de7346e95b0c50c28ad45937c4353f40e6ac3818b7cc72a1b",
+   "kind": "funding",
+   "n": 1,
+   "mode": "segwit",
+   "layout": "p2wsh-pins",
+   "level": 80,
+   "D": [
+    56,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59
+   ],
+   "forgery_bits": 80.09,
+   "script_bytes": 1985,
+   "script_ops": 201,
+   "script_sha256": "601a197c2b62de46a4d7b45a650a26d90e31a1a7bed8fac0ef8bee81f8842942",
+   "height": 979202,
+   "block_hash": "000000000000000000017a055319d627113db2c474ac26db2199e3e3f533b405",
+   "position": 627,
+   "time": 1796680308,
+   "miner": {
+    "tag": "t*/Foundry USA Pool #dropgold//aa!i",
+    "pool": "Foundry USA"
+   },
+   "fee": 866,
+   "vsize": 289,
+   "fee_rate": 3.0,
+   "value": 10000,
+   "out_value": 19760,
+   "spent_by": {
+    "txid": "be612abb74ec6181056694fcdbde884f9d47421d3540cf1a49c9419c880ed5d6",
+    "input": 0,
+    "height": 979221
+   },
+   "derived": true,
+   "details": {},
+   "checks": {
+    "script_hash": true
+   },
+   "ok": true
+  },
+  {
    "id": "1636ffe6bdb9afbf6d66cdc784cbde94b8cb3aefd71208b2730e0b6cb253a402:funding:0",
    "txid": "1636ffe6bdb9afbf6d66cdc784cbde94b8cb3aefd71208b2730e0b6cb253a402",
    "kind": "funding",
@@ -70630,6 +70678,77 @@
    "details": {
     "witness_items": 51,
     "witness_bytes": 3855,
+    "model": "accepted",
+    "arrangements": 120,
+    "cutoff": 120,
+    "forgery_bits_spend": 80.09,
+    "t_lengths": [
+     56,
+     59,
+     59,
+     59,
+     59,
+     59,
+     59,
+     59,
+     59
+    ]
+   }
+  },
+  {
+   "id": "be612abb74ec6181056694fcdbde884f9d47421d3540cf1a49c9419c880ed5d6:spend:0",
+   "txid": "be612abb74ec6181056694fcdbde884f9d47421d3540cf1a49c9419c880ed5d6",
+   "kind": "spend",
+   "n": 0,
+   "mode": "segwit",
+   "layout": "p2wsh-pins",
+   "level": 80,
+   "D": [
+    56,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59
+   ],
+   "forgery_bits": 80.09,
+   "script_bytes": 1985,
+   "script_ops": 201,
+   "script_sha256": "601a197c2b62de46a4d7b45a650a26d90e31a1a7bed8fac0ef8bee81f8842942",
+   "height": 979221,
+   "block_hash": "000000000000000000015992e121aa055a60c9376828a766750a7ddfb47de40b",
+   "position": 2494,
+   "time": 1796691871,
+   "miner": {
+    "tag": "/ViaBTC/Mined by poltavec90/,",
+    "pool": "ViaBTC"
+   },
+   "fee": 2270,
+   "vsize": 1134,
+   "out_value": 7730,
+   "value": 10000,
+   "fee_rate": 2.0,
+   "funding": {
+    "txid": "fde67342ec7bea5de7346e95b0c50c28ad45937c4353f40e6ac3818b7cc72a1b",
+    "vout": 1,
+    "height": 979202
+   },
+   "checks": {
+    "script_hash": true,
+    "relay": true,
+    "model": true,
+    "consensus": true,
+    "rebuilt": true,
+    "arrangements": true,
+    "t_lengths": true
+   },
+   "ok": true,
+   "details": {
+    "witness_items": 51,
+    "witness_bytes": 3856,
     "model": "accepted",
     "arrangements": 120,
     "cutoff": 120,
