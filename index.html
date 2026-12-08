@@ -34,6 +34,12 @@ button { font: inherit; color: inherit; }
 .top { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px 24px; }
 h1 { display: flex; align-items: center; gap: 10px; margin: 0; font: 600 26px/1.1 var(--text); letter-spacing: -0.02em; }
 h1 svg { width: 30px; height: 30px; flex: none; }
+.by { display: inline-flex; align-items: center; gap: 8px; color: var(--ink); text-decoration: none; font-size: 12px; white-space: nowrap; }
+.by span { color: var(--muted); letter-spacing: .02em; }
+.by svg { height: 30px; width: auto; display: block; }
+.by:hover span { color: var(--ink); }
+.top { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "title by" "title status"; align-items: center; gap: 6px 24px; }
+.top > :first-child { grid-area: title; } .top .by { grid-area: by; justify-self: end; } .top .status { grid-area: status; }
 .status { font-size: 13px; line-height: 1.5; color: var(--muted); text-align: right; font-variant-numeric: tabular-nums; }
 .callout { padding: 10px 14px; border-radius: 8px; background: var(--tint); font-size: 14px; }
 .callout.warn { background: var(--bad-bg); border: 1px solid var(--bad); }
@@ -94,6 +100,15 @@ h1 svg { width: 30px; height: 30px; flex: none; }
 .txs { padding: 16px; border-right: 1px solid var(--line); display: grid; gap: 8px; align-content: start; }
 h3 { margin: 0 0 8px; font: 600 13px var(--text); color: var(--muted); }
 .txs h3 { margin-bottom: 2px; }
+/* a block of more than ten transactions shows them ten at a time */
+.thead { display: flex; justify-content: space-between; align-items: center; gap: 4px 12px; flex-wrap: wrap; margin-bottom: 2px; }
+.thead h3 { margin: 0; }
+.tpager { display: flex; align-items: center; gap: 6px; font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.tpager span { margin-right: 2px; }
+.tpager button { width: 28px; height: 28px; padding: 0; display: grid; place-items: center; border: 1px solid var(--ctl); border-radius: 7px; background: var(--bg); cursor: pointer; }
+.tpager button:hover:not(:disabled) { border-color: var(--ink); }
+.tpager button:disabled { opacity: .35; cursor: default; }
+.tpager svg { width: 14px; height: 14px; }
 .tx { display: grid; grid-template-columns: 26px minmax(0, 1fr) auto; gap: 12px; align-items: center; width: 100%; padding: 10px 12px; text-align: left; cursor: pointer;
   border: 1px solid var(--ctl); border-radius: 10px; background: var(--bg); transition: border-color .15s; }
 .tx:hover { border-color: var(--m); }
@@ -125,20 +140,44 @@ div.jump { cursor: default; }
 .note { margin: 8px 0 0; font-size: 12px; color: var(--muted); }
 .empty { padding: 28px 16px; border: 1px dashed var(--line2); border-radius: 10px; color: var(--muted); text-align: center; flex: 1; }
 .empty b { display: block; color: var(--ink); font-weight: 500; font-size: 16px; margin-bottom: 4px; }
+/* the cumulative count of PQSB transactions: one step line over time, its area a light wash, one hairline grid */
+.growth { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px 14px; }
+.growth .chead p { margin: 2px 0 0; font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.seg { display: inline-flex; border: 1px solid var(--ctl); border-radius: 8px; overflow: hidden; }
+.seg button { height: 32px; padding: 0 13px; border: 0; background: var(--bg); font-size: 13px; font-weight: 500; cursor: pointer; }
+.seg button + button { border-left: 1px solid var(--ctl); }
+.seg button:hover:not([aria-pressed="true"]) { background: var(--tint); }
+.seg button[aria-pressed="true"] { background: var(--btn); color: var(--btn-ink); }
+.seg button:focus-visible { outline-offset: -3px; }
+.gplot { position: relative; margin-top: 14px; }
+.gplot svg { display: block; width: 100%; height: 240px; overflow: visible; touch-action: pan-y; }
+.gplot .grid { stroke: var(--line); stroke-width: 1; shape-rendering: crispEdges; }
+.gplot .base { stroke: var(--line2); }
+.gplot .ax { fill: var(--muted); font: 12px var(--text); font-variant-numeric: tabular-nums; }
+.gplot .ax.strong { fill: var(--ink); font-weight: 600; }
+.gplot .area { fill: var(--seg); fill-opacity: .12; }
+.gplot .ln { fill: none; stroke: var(--seg); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+.gplot .xh { stroke: var(--muted); stroke-width: 1; shape-rendering: crispEdges; }
+.gplot .dot { fill: var(--seg); stroke: var(--surface); stroke-width: 2; }
+.gtip { position: absolute; top: 0; z-index: 2; pointer-events: none; padding: 7px 10px; background: var(--surface); border: 1px solid var(--line2);
+  border-radius: 8px; box-shadow: 0 6px 18px var(--shade); font-size: 12px; line-height: 1.45; white-space: nowrap; color: var(--muted); font-variant-numeric: tabular-nums; }
+.gtip b { display: block; color: var(--ink); font-size: 15px; font-weight: 600; }
+.growth .note { margin-top: 10px; text-align: center; }
 footer { display: flex; justify-content: flex-end; align-items: baseline; gap: 10px; color: var(--muted); font-size: 13px; }
 /* inside the builder's Explorer tab (tools/pqsb_app.py): the tab gives the title and the frame */
 body.embedded main { padding: 0 0 8px; }
-body.embedded .top h1, body.embedded footer { display: none; }
+body.embedded .top h1, body.embedded .by, body.embedded footer { display: none; }
 body.embedded .top { justify-content: flex-end; }
 #txh:focus { outline: none; }
 @media (max-width: 860px) { .pbody { grid-template-columns: minmax(0, 1fr); } .txs { border-right: 0; border-bottom: 1px solid var(--line); } .backlink { display: inline; } }
-@media (max-width: 600px) { .status { text-align: left; } .chead { display: grid; gap: 10px; } .pager { flex-wrap: wrap; } .pager #range { flex: 1 1 100%; }
-  .pager button { min-width: 44px; height: 44px; } .copy { height: 36px; } footer a, .ext, .backlink { display: inline-block; padding-block: 12px; margin-block: -12px; } .phead h2 { font-size: 19px; } .txd { padding: 16px; } .chain { padding: 14px 14px 12px; } .link { flex-basis: 26px; } }
+@media (max-width: 600px) { .status { text-align: left; } .seg { justify-self: start; } .top { grid-template-areas: "title by" "status status"; } .by { flex-direction: column; align-items: flex-end; gap: 2px; } .by svg { height: 24px; } .chead { display: grid; gap: 10px; } .pager { flex-wrap: wrap; } .pager #range { flex: 1 1 100%; }
+  .pager button { min-width: 44px; height: 44px; } .tpager button { width: 40px; height: 40px; } .seg button { height: 40px; } .gplot svg { height: 200px; } .growth { padding: 14px 14px 12px; } .copy { height: 36px; } footer a, .ext, .backlink { display: inline-block; padding-block: 12px; margin-block: -12px; } .phead h2 { font-size: 19px; } .txd { padding: 16px; } .chain { padding: 14px 14px 12px; } .link { flex-basis: 26px; } }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
 </style></head><body><main>
 <header class="top">
   <div><h1><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="31" fill="#f7931a"/><path fill="#fff" d="M46.1 27.4c.6-4.3-2.6-6.5-7-8.1l1.4-5.8-3.5-.9-1.4 5.6c-.9-.2-1.9-.4-2.8-.7l1.4-5.6-3.5-.9-1.4 5.8-2.2-.5-4.8-1.2-.9 3.8s2.6.6 2.5.6c1.4.4 1.7 1.3 1.6 2l-1.6 6.6-2.7 10.7c-.2.4-.6 1.1-1.6.8l-2.6-.6-1.7 4 4.6 1.1 2.5.7-1.5 5.8 3.5.9 1.4-5.8 2.8.7-1.4 5.8 3.5.9 1.5-5.8c6 1.1 10.5.7 12.4-4.7 1.5-4.4-.1-6.9-3.2-8.5 2.3-.6 4-2.1 4.5-5.2zm-8 11.3c-1.1 4.4-8.4 2-10.8 1.4l1.9-7.7c2.4.6 10 1.8 8.9 6.3zm1.1-11.3c-1 4-7.1 2-9.1 1.5l1.7-7c2 .5 8.4 1.4 7.4 5.5z"/></svg>PQSB Explorer</h1>
 </div>
+  <a class="by" href="https://espressosys.com" target="_blank" rel="noopener" aria-label="Built by Espresso Systems"><span>Built by</span><svg viewBox="44 52 1112 364" fill="currentColor" aria-hidden="true"><path d="M543.5,60.6v17.2h-63.4v41.4h60.6v17.2h-60.6v43h63.4v17.2h-82.2v-136H543.5z"/><path d="M565.6,190.2c-6.7-5.6-10.4-13.1-10.9-22.6h18.4c0.5,4.7,2.5,8.4,5.9,11.2c3.4,2.8,7.5,4.2,12.3,4.2c4.9,0,8.7-1.1,11.4-3.2c2.7-2.1,4-4.7,4-7.8c0-3.9-1.6-6.8-4.8-8.7c-3.2-1.9-8.2-3.9-15-5.9c-6.3-1.9-11.4-3.8-15.5-5.7c-4.1-1.9-7.5-4.8-10.4-8.5c-2.9-3.7-4.3-8.7-4.3-14.8c0-4.7,1.3-9.1,3.8-13.3c2.5-4.2,6.2-7.6,11.1-10.2c4.9-2.6,10.7-3.9,17.5-3.9c9.6,0,17.5,2.6,23.6,7.8c6.1,5.2,9.7,12.5,10.6,21.8h-18.4c-0.7-4.4-2.4-7.8-5.1-10.3c-2.7-2.5-6.3-3.7-10.7-3.7c-4,0-7.3,1.1-10,3.2c-2.7,2.1-4,5-4,8.6c0,3.7,1.6,6.5,4.7,8.4c3.1,1.9,8.1,3.9,14.9,6c6.3,1.7,11.5,3.6,15.6,5.5c4.1,1.9,7.6,4.8,10.5,8.6c2.9,3.8,4.3,8.8,4.3,15.1c0,5.1-1.5,9.6-4.4,13.7c-2.9,4.1-7,7.2-12.1,9.5c-5.1,2.3-10.9,3.4-17.3,3.4C580.9,198.6,572.3,195.8,565.6,190.2z"/><path d="M712.6,106.8c6.9,3.9,12.4,9.5,16.5,16.9c4.1,7.4,6.2,16.1,6.2,26.1s-2.1,18.7-6.2,26.1c-4.1,7.4-9.6,13-16.5,16.9c-6.9,3.9-14.3,5.8-22.3,5.8c-6.7,0-12.8-1.3-18.3-3.9c-5.5-2.6-10-6.4-13.3-11.3v52.4h-18.4V103h16.2l1.6,14.2c3.3-5.2,7.8-9.2,13.5-12c5.7-2.8,11.9-4.2,18.7-4.2C698.3,101,705.7,103,712.6,106.8zM702.4,178c4.5-2.5,8-6.2,10.6-11.1c2.6-4.9,3.9-10.6,3.9-17.1c0-6.5-1.3-12.2-3.9-17.1c-2.6-4.9-6.1-8.6-10.6-11.1c-4.5-2.5-9.4-3.8-14.7-3.8c-5.2,0-10.1,1.3-14.6,3.9c-4.5,2.6-8.2,6.3-10.9,11.2c-2.7,4.9-4.1,10.5-4.1,16.9c0,6.4,1.4,12,4.1,16.9c2.7,4.9,6.4,8.6,10.9,11.2c4.5,2.6,9.4,3.9,14.6,3.9C693,181.8,697.9,180.6,702.4,178z"/><path d="M748.4,137.4c0-11.3,3.2-20.2,9.6-26.7c6.4-6.5,14.8-9.7,25.2-9.7c3.3,0,6.7,0.5,10.2,1.4v16.8c-1.2-0.1-3.6-0.2-7.2-0.2c-6.3,0-11.1,1.7-14.4,5.2c-3.3,3.5-5,9.3-5,17.6v54.8h-18.4V137.4z"/><path d="M889.2,157h-72.6c1.3,7.6,4.6,13.6,9.7,18.1c5.1,4.5,11.3,6.7,18.5,6.7c11.6,0,19.5-4.4,23.6-13.2h18.8c-2.8,9.1-8,16.3-15.7,21.8c-7.7,5.5-16.6,8.2-26.7,8.2c-8.9,0-17-2.1-24.2-6.2c-7.2-4.1-12.8-9.9-16.9-17.3c-4.1-7.4-6.1-15.8-6.1-25.3c0-9.5,2-17.9,6-25.3s9.6-13.2,16.8-17.3c7.2-4.1,15.3-6.2,24.4-6.2c8.1,0,15.6,2.1,22.5,6.4c6.9,4.3,12.3,10.1,16.3,17.6c4,7.5,6,15.7,6,24.8C889.6,152.8,889.4,155.2,889.2,157zM826.5,124.3c-5,4.3-8.2,10.2-9.7,17.5h53.8c-0.7-6.5-3.4-12.2-8.2-16.9c-4.8-4.7-10.7-7.1-17.6-7.1C837.6,117.8,831.5,120,826.5,124.3z"/><path d="M908.7,190.2c-6.7-5.6-10.4-13.1-10.9-22.6h18.4c0.5,4.7,2.5,8.4,5.9,11.2c3.4,2.8,7.5,4.2,12.3,4.2c4.9,0,8.7-1.1,11.4-3.2c2.7-2.1,4-4.7,4-7.8c0-3.9-1.6-6.8-4.8-8.7c-3.2-1.9-8.2-3.9-15-5.9c-6.3-1.9-11.4-3.8-15.5-5.7c-4.1-1.9-7.5-4.8-10.4-8.5c-2.9-3.7-4.3-8.7-4.3-14.8c0-4.7,1.3-9.1,3.8-13.3c2.5-4.2,6.2-7.6,11.1-10.2c4.9-2.6,10.7-3.9,17.5-3.9c9.6,0,17.5,2.6,23.6,7.8c6.1,5.2,9.7,12.5,10.6,21.8H948c-0.7-4.4-2.4-7.8-5.1-10.3c-2.7-2.5-6.3-3.7-10.7-3.7c-4,0-7.3,1.1-10,3.2c-2.7,2.1-4,5-4,8.6c0,3.7,1.6,6.5,4.7,8.4c3.1,1.9,8.1,3.9,14.9,6c6.3,1.7,11.5,3.6,15.6,5.5c4.1,1.9,7.6,4.8,10.5,8.6c2.9,3.8,4.3,8.8,4.3,15.1c0,5.1-1.5,9.6-4.4,13.7c-2.9,4.1-7,7.2-12.1,9.5c-5.1,2.3-10.9,3.4-17.3,3.4C924,198.6,915.4,195.8,908.7,190.2z"/><path d="M988.3,190.2c-6.7-5.6-10.4-13.1-10.9-22.6h18.4c0.5,4.7,2.5,8.4,5.9,11.2c3.4,2.8,7.5,4.2,12.3,4.2c4.9,0,8.7-1.1,11.4-3.2c2.7-2.1,4-4.7,4-7.8c0-3.9-1.6-6.8-4.8-8.7c-3.2-1.9-8.2-3.9-15-5.9c-6.3-1.9-11.4-3.8-15.5-5.7c-4.1-1.9-7.5-4.8-10.4-8.5c-2.9-3.7-4.3-8.7-4.3-14.8c0-4.7,1.3-9.1,3.8-13.3c2.5-4.2,6.2-7.6,11.1-10.2c4.9-2.6,10.7-3.9,17.5-3.9c9.6,0,17.5,2.6,23.6,7.8c6.1,5.2,9.7,12.5,10.6,21.8h-18.4c-0.7-4.4-2.4-7.8-5.1-10.3c-2.7-2.5-6.3-3.7-10.7-3.7c-4,0-7.3,1.1-10,3.2c-2.7,2.1-4,5-4,8.6c0,3.7,1.6,6.5,4.7,8.4c3.1,1.9,8.1,3.9,14.9,6c6.3,1.7,11.5,3.6,15.6,5.5c4.1,1.9,7.6,4.8,10.5,8.6c2.9,3.8,4.3,8.8,4.3,15.1c0,5.1-1.5,9.6-4.4,13.7c-2.9,4.1-7,7.2-12.1,9.5c-5.1,2.3-10.9,3.4-17.3,3.4C1003.6,198.6,995,195.8,988.3,190.2z"/><path d="M1078.7,192.1c-7.4-4.3-13.2-10.2-17.4-17.6s-6.3-15.6-6.3-24.7c0-9.1,2.1-17.3,6.3-24.7s10-13.3,17.4-17.6c7.4-4.3,15.6-6.5,24.7-6.5c9.1,0,17.3,2.2,24.7,6.5c7.4,4.3,13.2,10.2,17.4,17.6s6.3,15.6,6.3,24.7c0,9.1-2.1,17.3-6.3,24.7s-10,13.3-17.4,17.6c-7.4,4.3-15.6,6.5-24.7,6.5C1094.4,198.6,1086.1,196.5,1078.7,192.1zM1118.8,177.7c4.5-2.7,8.1-6.5,10.7-11.4c2.6-4.9,3.9-10.4,3.9-16.5c0-6.1-1.3-11.6-3.9-16.5c-2.6-4.9-6.2-8.7-10.7-11.4c-4.5-2.7-9.7-4.1-15.4-4.1c-5.7,0-10.9,1.4-15.4,4.1c-4.5,2.7-8.1,6.5-10.7,11.4c-2.6,4.9-3.9,10.4-3.9,16.5c0,6.1,1.3,11.6,3.9,16.5c2.6,4.9,6.2,8.7,10.7,11.4c4.5,2.7,9.7,4.1,15.4,4.1C1109.2,181.8,1114.3,180.5,1118.8,177.7z"/><path d="M477.9,368.4c-7.5-4.1-13.1-9.5-17-16.2c-3.9-6.7-5.9-13.7-6.2-21h19.4c0.9,8.5,4.1,15,9.5,19.5c5.4,4.5,12.4,6.7,21.1,6.7c8.3,0,14.8-1.8,19.6-5.5c4.8-3.7,7.2-8.5,7.2-14.5c0-4.4-1.4-8.1-4.2-11.1s-6.3-5.4-10.5-7.3c-4.2-1.9-10-4.1-17.3-6.6c-9.3-3.2-16.8-6.2-22.4-8.9c-5.6-2.7-10.4-6.6-14.4-11.7c-4-5.1-6-11.5-6-19.4c0-7.5,1.9-14.1,5.8-19.8c3.9-5.7,9.2-10.2,16.1-13.3c6.9-3.1,14.6-4.7,23.3-4.7c9.6,0,17.9,2.1,24.8,6.2c6.9,4.1,12.2,9.5,15.9,16.1c3.7,6.6,5.7,13.6,6.1,21.1h-19.4c-0.5-7.9-3.3-14.2-8.3-19c-5-4.8-11.4-7.2-19.1-7.2c-8,0-14.4,1.9-19.1,5.8c-4.7,3.9-7.1,8.8-7.1,14.8c0,4.3,1.4,7.8,4.1,10.7c2.7,2.9,6.1,5.2,10.1,6.9c4,1.7,9.6,3.8,16.8,6.2c9.3,3.1,16.9,6,22.7,8.8c5.8,2.8,10.8,6.8,14.9,12.1c4.1,5.3,6.2,12,6.2,20.3c0,7.2-1.9,13.6-5.8,19.3c-3.9,5.7-9.3,10.1-16.2,13.2c-6.9,3.1-14.9,4.7-23.8,4.7C494.3,374.6,485.4,372.6,477.9,368.4z"/><path d="M626.9,279h19.6l-52,132.8h-19.8l16.4-40.4L555.3,279h20.4l21.8,59.2c1.7,4.7,2.9,9.1,3.6,13.4h0.4c0.7-4.3,1.9-8.7,3.6-13.4L626.9,279z"/><path d="M659.5,366.2c-6.7-5.6-10.4-13.1-10.9-22.6H667c0.5,4.7,2.5,8.4,5.9,11.2c3.4,2.8,7.5,4.2,12.3,4.2c4.9,0,8.7-1.1,11.4-3.2c2.7-2.1,4-4.7,4-7.8c0-3.9-1.6-6.8-4.8-8.7c-3.2-1.9-8.2-3.9-15-5.9c-6.3-1.9-11.4-3.8-15.5-5.7c-4.1-1.9-7.5-4.8-10.4-8.5c-2.9-3.7-4.3-8.7-4.3-14.8c0-4.7,1.3-9.1,3.8-13.3c2.5-4.2,6.2-7.6,11.1-10.2c4.9-2.6,10.7-3.9,17.5-3.9c9.6,0,17.5,2.6,23.6,7.8c6.1,5.2,9.7,12.5,10.6,21.8h-18.4c-0.7-4.4-2.4-7.8-5.1-10.3c-2.7-2.5-6.3-3.7-10.7-3.7c-4,0-7.3,1.1-10,3.2c-2.7,2.1-4,5-4,8.6c0,3.7,1.6,6.5,4.7,8.4c3.1,1.9,8.1,3.9,14.9,6c6.3,1.7,11.5,3.6,15.6,5.5c4.1,1.9,7.6,4.8,10.5,8.6c2.9,3.8,4.3,8.8,4.3,15.1c0,5.1-1.5,9.6-4.4,13.7c-2.9,4.1-7,7.2-12.1,9.5c-5.1,2.3-10.9,3.4-17.3,3.4C674.8,374.6,666.2,371.8,659.5,366.2z"/><path d="M778.9,294.6h-27.2v45.6c0,6.4,1.5,10.8,4.5,13.3c3,2.5,7.8,3.7,14.3,3.7l7-0.2v15.4c-3.9,0.9-7.9,1.4-12,1.4c-9.3,0-17-2.8-23.1-8.4c-6.1-5.6-9.1-13.3-9.1-23l-0.2-94.8h18.6V279h27.2V294.6z"/><path d="M874.4,333h-72.6c1.3,7.6,4.6,13.6,9.7,18.1c5.1,4.5,11.3,6.7,18.5,6.7c11.6,0,19.5-4.4,23.6-13.2h18.8c-2.8,9.1-8,16.3-15.7,21.8c-7.7,5.5-16.6,8.2-26.7,8.2c-8.9,0-17-2.1-24.2-6.2c-7.2-4.1-12.8-9.9-16.9-17.3c-4.1-7.4-6.1-15.8-6.1-25.3c0-9.5,2-17.9,6-25.3c4-7.4,9.6-13.2,16.8-17.3c7.2-4.1,15.3-6.2,24.4-6.2c8.1,0,15.6,2.1,22.5,6.4c6.9,4.3,12.3,10.1,16.3,17.6c4,7.5,6,15.7,6,24.8C874.8,328.8,874.7,331.2,874.4,333zM811.7,300.3c-5,4.3-8.2,10.2-9.7,17.5h53.8c-0.7-6.5-3.4-12.2-8.2-16.9c-4.8-4.7-10.7-7.1-17.6-7.1C822.8,293.8,816.7,296,811.7,300.3z"/><path d="M887.6,317.2c0-7.7,1.6-14.7,4.7-20.8c3.1-6.1,7.6-10.9,13.4-14.3c5.8-3.4,12.6-5.1,20.3-5.1c5.7,0,10.8,1,15.1,3.1c4.3,2.1,7.8,4.4,10.4,7.1c2.6,2.7,4.2,4.9,4.7,6.8h0.4c0.5-1.9,2.1-4.1,4.7-6.8c2.6-2.7,6.1-5,10.4-7.1c4.3-2.1,9.4-3.1,15.1-3.1c7.7,0,14.5,1.7,20.3,5.1s10.3,8.2,13.4,14.3c3.1,6.1,4.7,13.1,4.7,20.8v55.4h-18.4v-54c0-7.7-1.7-13.7-5.2-18c-3.5-4.3-8.6-6.4-15.4-6.4c-6.8,0-11.9,2.2-15.4,6.5c-3.5,4.3-5.2,10.4-5.2,18.3v53.8h-18.4V319c0-7.9-1.7-14-5.2-18.3c-3.5-4.3-8.6-6.5-15.4-6.5s-11.9,2.1-15.4,6.4c-3.5,4.3-5.2,10.3-5.2,18v54h-18.4V317.2z"/><path d="M1049.8,366.2c-6.7-5.6-10.4-13.1-10.9-22.6h18.4c0.5,4.7,2.5,8.4,5.9,11.2c3.4,2.8,7.5,4.2,12.3,4.2c4.9,0,8.7-1.1,11.4-3.2c2.7-2.1,4-4.7,4-7.8c0-3.9-1.6-6.8-4.8-8.7c-3.2-1.9-8.2-3.9-15-5.9c-6.3-1.9-11.4-3.8-15.5-5.7c-4.1-1.9-7.5-4.8-10.4-8.5c-2.9-3.7-4.3-8.7-4.3-14.8c0-4.7,1.3-9.1,3.8-13.3c2.5-4.2,6.2-7.6,11.1-10.2c4.9-2.6,10.7-3.9,17.5-3.9c9.6,0,17.5,2.6,23.6,7.8c6.1,5.2,9.7,12.5,10.6,21.8h-18.4c-0.7-4.4-2.4-7.8-5.1-10.3c-2.7-2.5-6.3-3.7-10.7-3.7c-4,0-7.3,1.1-10,3.2c-2.7,2.1-4,5-4,8.6c0,3.7,1.6,6.5,4.7,8.4c3.1,1.9,8.1,3.9,14.9,6c6.3,1.7,11.5,3.6,15.6,5.5c4.1,1.9,7.6,4.8,10.5,8.6c2.9,3.8,4.3,8.8,4.3,15.1c0,5.1-1.5,9.6-4.4,13.7c-2.9,4.1-7,7.2-12.1,9.5c-5.1,2.3-10.9,3.4-17.3,3.4C1065.1,374.6,1056.5,371.8,1049.8,366.2z"/><path d="M251.4,157.2c3.8,0,7.4,0.4,11,1V65.1h-22v93.1C243.9,157.5,247.6,157.2,251.4,157.2z"/><path d="M218.4,167.2l-89.8-92.1l-18.4,18.4l92.1,89.8C206.7,176.9,212.1,171.5,218.4,167.2z"/><path d="M202.2,183.6L73.1,127.2l-10.7,25.9l131.1,51.4C195.1,196.9,198.1,189.8,202.2,183.6z"/><path d="M308.7,202.3l51.9-22.7l-6.1-14.8l-52.7,20.7C304.9,190.6,307.2,196.3,308.7,202.3z"/><path d="M283.3,166.6l28.9-71l-18.5-7.7l-29.8,70.6C270.9,160,277.4,162.8,283.3,166.6z"/><path d="M299.4,182l44.8-46l-12.7-12.7l-46,44.8C290.9,171.9,295.6,176.6,299.4,182z"/><path d="M239.6,158.4l-42-103.2l-22.2,9.2L218.8,167C225,162.9,232,159.9,239.6,158.4z"/><path d="M251.4,275.2c-3.8,0-7.4-0.4-11-1v93.3h22v-93.3C258.8,274.8,255.1,275.2,251.4,275.2z"/><path d="M263.9,273.8l29.9,70.8l18.5-7.7l-28.9-71.2C277.4,269.6,270.9,272.3,263.9,273.8z"/><path d="M285.5,264.3l46.1,44.9l12.7-12.7l-44.9-46.1C295.6,255.7,290.9,260.4,285.5,264.3z"/><path d="M193.5,227.9L62.3,279.3L73,305.2l129.2-56.4C198.1,242.5,195.1,235.5,193.5,227.9z"/><path d="M218.8,265.4l-43.4,102.9l22.2,9.2L239.6,274C232,272.5,225,269.5,218.8,265.4z"/><path d="M202.4,249.1L110.1,339l18.4,18.4l89.9-92.3C212.1,260.9,206.7,255.4,202.4,249.1z"/><path d="M363.7,223.2L48.2,231.1L48.2,201.1L363.7,209.2Z"/></svg></a>
   <div class="status" id="status">Loading the index…</div>
 </header>
 <div id="sample" class="callout hidden"></div>
@@ -160,6 +199,13 @@ body.embedded .top { justify-content: flex-end; }
   <div class="strip" id="strip" role="group" aria-label="Blocks, oldest to newest. Arrow keys move between them; Home and End go to the oldest and the latest."></div>
 </section>
 <section id="panel"></section>
+<section class="growth hidden" id="growth" aria-labelledby="growthh">
+  <div class="chead"><div><h2 id="growthh">Cumulative PQSB transactions</h2><p id="gsum"></p></div>
+    <div class="seg" role="group" aria-label="Time range">
+      <button type="button" data-r="all" aria-pressed="true">All</button><button type="button" data-r="3d" aria-pressed="false" aria-label="Last 3 days">3D</button><button type="button" data-r="24h" aria-pressed="false" aria-label="Last 24 hours">24H</button></div></div>
+  <div class="gplot" id="gplot"><svg id="gsvg" tabindex="0" role="img"></svg><div class="gtip hidden" id="gtip" aria-hidden="true"></div></div>
+  <p class="note">Deposits into P2WSH locks are counted once the lock is spent.</p>
+</section>
 <p id="live" class="sr-only" aria-live="polite"></p>
 <footer><a href="https://github.com/EspressoSystems/PQSB" rel="noopener">GitHub</a><span aria-hidden="true">·</span><a href="https://espressosys.com" rel="noopener">espressosys.com</a></footer>
 </main>
@@ -182,6 +228,7 @@ const ICON = {
   ok: '<svg viewBox="0 0 18 18" role="img" aria-label="Passed:"><circle cx="9" cy="9" r="8" fill="none" stroke="var(--ok)" stroke-width="1.4"/><path d="M5.5 9.2l2.3 2.3 4.7-4.9" fill="none" stroke="var(--ok)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>',
   bad: '<svg viewBox="0 0 18 18" role="img" aria-label="Failed:"><circle cx="9" cy="9" r="8" fill="var(--bad-bg)" stroke="var(--bad)" stroke-width="1.4"/><path d="M6.3 6.3l5.4 5.4M11.7 6.3l-5.4 5.4" stroke="var(--bad)" stroke-width="1.6" stroke-linecap="round"/></svg>',
   na: '<svg viewBox="0 0 18 18" role="img" aria-label="Not run:"><circle cx="9" cy="9" r="8" fill="none" stroke="var(--ctl)" stroke-width="1.4" stroke-dasharray="2.5 2.5"/><path d="M6 9h6" stroke="var(--muted)" stroke-width="1.6" stroke-linecap="round"/></svg>',
+  back: '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3L5 8l5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>',
   go: '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>',
   out: '<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M4.5 2.5h5v5M9.5 2.5L3 9" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>',
   copy: '<svg viewBox="0 0 14 14" aria-hidden="true"><rect x="4.5" y="4.5" width="7.5" height="7.5" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M9.5 2.5v-.5A1 1 0 0 0 8.5 1H3a1 1 0 0 0-1 1v5.5a1 1 0 0 0 1 1h.5" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>',
@@ -193,11 +240,12 @@ const CHECKS = {
   script_hash: ['The witness script hashes to the spent output', 'SHA256 of the script is the P2WSH program', 'The witness script does not hash to the spent output'],
   rebuilt: ['The script is rebuilt from its commitments and key', 'byte for byte, by the layout’s own script builder', 'The script differs from its layout rebuilt from its commitments and key'],
   relay: ['Within the standard P2WSH relay limits', 'script up to 3,600 bytes, items up to 80, up to 100 items', 'Outside the standard P2WSH relay limits'],
-  arrangements: ['Arrangements left to a forger within the cutoff', 'the pins leave a forger few orders of the openings', 'More arrangements left to a forger than the cutoff'],
+  arrangements: ['Arrangements left to a forger within the cutoff', 'the tags, or the pins of an earlier lock, leave a forger few orders of the openings', 'More arrangements left to a forger than the cutoff'],
   t_lengths: ['T has its exact length at each position', 'the short signature at each position against the layout’s D', 'T does not have its exact length at every position'],
   limits: ['Within 10,000 bytes and 201 operations', 'the consensus limits of a script', 'Over 10,000 bytes or 201 operations'],
 };
-let D = null, LOCKS = [], BLOCKS = [], openB = null, openT = null, start = null;
+let D = null, LOCKS = [], BLOCKS = [], openB = null, openT = null, start = null, tpage = 0;
+const PER = 10;                                             // transactions of the open block shown at a time
 const site = () => ({main: 'https://mempool.space/', test: 'https://mempool.space/testnet/', testnet4: 'https://mempool.space/testnet4/', signet: 'https://mempool.space/signet/'}[D.chain] || null);
 const ext = (path, label) => site() ? `<a class="ext" href="${esc(site() + path.split('/').map(encodeURIComponent).join('/'))}" target="_blank" rel="noopener">${label}${ICON.out}<span class="sr-only"> (opens in a new tab)</span></a>` : '';
 const allTx = () => [...D.entries, ...(D.mempool || [])];
@@ -399,6 +447,26 @@ function blockinfo(b) {
   rows.push(['Fees', sat(fees)]);
   return `<div><h3>${mp ? 'Waiting for a block' : 'This block'}</h3>${kv(rows)}<p class="note">Choose a transaction to see its checks.</p></div>`;
 }
+// The open block's transactions, ten at a time when it has more, with arrows to the previous and the next ten
+function txlist(b) {
+  const pages = Math.ceil(b.txs.length / PER);
+  tpage = Math.max(0, Math.min(pages - 1, tpage));
+  const from = tpage * PER, rows = b.txs.slice(from, from + PER);
+  const pager = pages > 1 ? `<div class="tpager" role="group" aria-label="Ten transactions at a time"><span>${rows.length > 1 ? `${n(from + 1)}–${n(from + rows.length)}` : n(from + 1)} of ${n(b.txs.length)}</span>
+    <button type="button" id="tprev" data-tp="-1" aria-label="Previous ten transactions"${tpage === 0 ? ' disabled' : ''}>${ICON.back}</button>
+    <button type="button" id="tnext" data-tp="1" aria-label="Next ten transactions"${tpage >= pages - 1 ? ' disabled' : ''}>${ICON.go}</button></div>` : '';
+  return `<div class="thead"><h3>${plural(b.txs.length, 'PQSB transaction')}</h3>${pager}</div>${rows.map(txrow).join('')}`;
+}
+function txpage(dir) {
+  const b = blockOf(openB); if (!b) return;
+  tpage += dir; $('#txs').innerHTML = txlist(b);
+  const from = tpage * PER, to = Math.min(b.txs.length, from + PER);
+  // keep focus on the arrow pressed, or on the other one when this end of the list disables it
+  const want = $(dir < 0 ? '#tprev' : '#tnext');
+  (want && !want.disabled ? want : $(dir < 0 ? '#tnext' : '#tprev'))?.focus();
+  live(`Transactions ${n(from + 1)} to ${n(to)} of ${n(b.txs.length)}.`);
+  tell();
+}
 function panel() {
   const b = blockOf(openB), el = $('#panel');
   if (!b) { el.className = ''; el.innerHTML = ''; return; }
@@ -406,7 +474,7 @@ function panel() {
   el.className = 'panel';
   el.innerHTML = `<div class="phead"><h2>${mp ? 'Mempool' : `Block ${n(b.height)}`}</h2>
     <p>${mp ? 'Spends seen by our node, not yet in a block' : `${esc((b.miner && (b.miner.pool || b.miner.tag)) || 'Unknown miner')}, ${when(b.time)} · ${ext('block/' + b.hash, 'View on mempool.space')}`}</p></div>
-    <div class="pbody"><div class="txs"><h3>${plural(b.txs.length, 'PQSB transaction')}</h3>${b.txs.map(txrow).join('')}</div>
+    <div class="pbody"><div class="txs" id="txs">${txlist(b)}</div>
     <div class="txd" id="txd">${t ? txdetail(t) : blockinfo(b)}</div></div>`;
 }
 
@@ -415,6 +483,8 @@ function hashFor() { const t = openT && allTx().find(e => e.id === openT); retur
 function select(bk, tid, {push = true, url = true, focus = null, scrollTx = false} = {}) {
   const b = blockOf(bk);
   if (b && !tid && b.txs.length === 1) tid = b.txs[0].id;       // a block of one transaction opens straight to it
+  if (bk !== openB) tpage = 0;                                  // another block starts at its first ten; a transaction, at its own ten
+  if (b && tid) { const i = b.txs.findIndex(e => e.id === tid); if (i >= 0) tpage = Math.floor(i / PER); }
   openB = bk; openT = tid || null;
   show(openB); strip(); panel();
   const h = hashFor();
@@ -438,6 +508,100 @@ function header() {
   $('#stale').classList.toggle('hidden', !msg);
   $('#stale').textContent = msg;
 }
+
+// ---- the cumulative count: each confirmed PQSB transaction (a txid, counted once) at its block's time, a step per block
+let SERIES = [], RANGE = 'all', VIEW = null, gi = -1;
+const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+function series() {
+  const first = new Map();
+  for (const e of D.entries) if (e.height != null && e.time != null) { const f = first.get(e.txid); if (!f || e.time < f.time) first.set(e.txid, e); }
+  const by = new Map();
+  for (const e of first.values()) { if (!by.has(e.height)) by.set(e.height, {t: e.time, h: e.height, add: 0}); by.get(e.height).add++; }
+  let c = 0;
+  SERIES = [...by.values()].sort((a, b) => a.t - b.t || a.h - b.h).map(p => ({...p, c: c += p.add}));
+}
+function niceTop(max) {
+  if (max <= 0) return {top: 1, step: 1};
+  const raw = max / 4, p = 10 ** Math.floor(Math.log10(raw)), m = raw / p;
+  const step = (m <= 1 ? 1 : m <= 2 ? 2 : m <= 2.5 ? 2.5 : m <= 5 ? 5 : 10) * p;
+  return {top: Math.ceil(max / step) * step, step};
+}
+function chart() {
+  const sec = $('#growth');
+  sec.classList.toggle('hidden', !SERIES.length);
+  const W = $('#gplot').clientWidth;
+  if (!SERIES.length || !W) return;
+  const svg = $('#gsvg'), H = svg.getBoundingClientRect().height || 240, last = SERIES[SERIES.length - 1];
+  const L = 46, R = 12, T = 10, B = 26, pw = W - L - R, ph = H - T - B;
+  const t1 = Math.max(last.t, D.updated || 0), span = {all: 0, '3d': 3 * 86400, '24h': 86400}[RANGE];
+  const t0 = span ? t1 - span : SERIES[0].t - Math.max(1800, (t1 - SERIES[0].t) * 0.01);
+  const pts = SERIES.filter(p => p.t >= t0), before = SERIES.filter(p => p.t < t0), base = before.length ? before[before.length - 1].c : 0;
+  const {top, step} = niceTop(last.c);                         // the axis starts at zero in every range: the area is the count
+  const x = t => +(L + (t - t0) / (t1 - t0) * pw).toFixed(1), y = c => +(T + ph - c / top * ph).toFixed(1);
+  VIEW = {pts, x, y, T, ph, W, base, t0, t1};
+  let g = '';
+  for (let v = 0; v <= top + 1e-9; v += step) g += `<line class="grid${v ? '' : ' base'}" x1="${L}" x2="${W - R}" y1="${y(v)}" y2="${y(v)}"/><text class="ax" x="${L - 8}" y="${y(v) + 4}" text-anchor="end">${n(+v.toFixed(2))}</text>`;
+  // time ticks, in UTC like the rest of the page: the smallest step that leaves about 60 px for each label. A date names
+  // its month at the first date shown and at the first of a month.
+  const steps = [3600, 7200, 10800, 21600, 43200, 86400, 172800, 604800, 1209600, 2592000];
+  const ts = steps.find(s => (t1 - t0) / s <= pw / 60) || steps[steps.length - 1];
+  let named = false;
+  for (let t = Math.ceil(t0 / ts) * ts; t <= t1; t += ts) {
+    if (x(t) < L + 14 || x(t) > W - R - 14) continue;
+    const d = new Date(t * 1000), mid = d.getUTCHours() === 0, day = d.getUTCDate();
+    const lab = mid ? (!named || day === 1 ? `${MON[d.getUTCMonth()]} ${day}` : String(day)) : `${String(d.getUTCHours()).padStart(2, '0')}:00`;
+    if (mid) named = true;
+    g += `<text class="ax${mid && ts < 86400 ? ' strong' : ''}" x="${x(t)}" y="${T + ph + 18}" text-anchor="middle">${lab}</text>`;
+  }
+  let d = `M${x(t0)},${y(base)}`;
+  for (const p of pts) d += `H${x(p.t)}V${y(p.c)}`;
+  d += `H${x(t1)}`;
+  g += `<path class="area" d="${d}V${y(0)}H${x(t0)}Z"/><path class="ln" d="${d}"/>`;
+  g += `<g id="ghov" visibility="hidden"><line class="xh" y1="${T}" y2="${T + ph}"/><circle class="dot" r="4.5"/></g>`;
+  svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
+  svg.innerHTML = g;
+  const rng = {all: '', '3d': ' in the last 3 days', '24h': ' in the last 24 hours'}[RANGE];
+  $('#gsum').textContent = `${n(last.c)} confirmed, to block ${n(last.h)}${span ? ` · ${last.c - base ? '+' + n(last.c - base) : 'none'}${rng}` : ''}`;
+  svg.setAttribute('aria-label', `Cumulative PQSB transactions${rng}: ${n(base)} at ${when(t0)}, ${n(last.c)} at ${when(t1)}. Arrow keys step through the blocks that added to it.`);
+  if (gi >= 0) hover(Math.min(gi, pts.length - 1));
+}
+function hover(i) {
+  const V = VIEW, tip = $('#gtip'), hv = $('#ghov');
+  if (!V || !hv || i < 0 || !V.pts.length) { gi = -1; tip.classList.add('hidden'); hv?.setAttribute('visibility', 'hidden'); return; }
+  gi = Math.max(0, Math.min(V.pts.length - 1, i));
+  const p = V.pts[gi], px = V.x(p.t), py = V.y(p.c);
+  hv.setAttribute('visibility', 'visible');
+  hv.querySelector('line').setAttribute('x1', px); hv.querySelector('line').setAttribute('x2', px);
+  hv.querySelector('circle').setAttribute('cx', px); hv.querySelector('circle').setAttribute('cy', py);
+  tip.innerHTML = `<b>${n(p.c)}</b>+${n(p.add)} in block ${n(p.h)}<br>${esc(when(p.t))}`;
+  tip.classList.remove('hidden');
+  const w = tip.offsetWidth, left = px + 12 + w > V.W ? px - 12 - w : px + 12;
+  tip.style.left = Math.max(0, left) + 'px'; tip.style.top = Math.max(0, Math.min(py - 20, V.T + V.ph - tip.offsetHeight)) + 'px';
+}
+function nearest(clientX) {
+  const V = VIEW, r = $('#gsvg').getBoundingClientRect(), px = (clientX - r.left) * (V.W / r.width);
+  let best = -1, bd = Infinity;
+  V.pts.forEach((p, i) => { const dd = Math.abs(V.x(p.t) - px); if (dd < bd) { bd = dd; best = i; } });
+  return best;
+}
+$('#gsvg').addEventListener('pointermove', ev => { if (VIEW && VIEW.pts.length) hover(nearest(ev.clientX)); });
+$('#gsvg').addEventListener('pointerleave', () => { if (document.activeElement !== $('#gsvg')) hover(-1); });
+$('#gsvg').addEventListener('focus', () => { if (VIEW && VIEW.pts.length && gi < 0) hover(VIEW.pts.length - 1); });
+$('#gsvg').addEventListener('blur', () => hover(-1));
+$('#gsvg').addEventListener('keydown', ev => {
+  if (!VIEW || !VIEW.pts.length) return;
+  const k = VIEW.pts.length - 1, j = {ArrowLeft: gi - 1, ArrowRight: gi + 1, Home: 0, End: k}[ev.key];
+  if (j == null) return;
+  ev.preventDefault(); hover(j);
+  const p = VIEW.pts[gi]; live(`${n(p.c)} transactions after block ${n(p.h)}, which added ${n(p.add)}.`);
+});
+$('#growth .seg').addEventListener('click', ev => {
+  const b = ev.target.closest('[data-r]'); if (!b) return;
+  RANGE = b.dataset.r; gi = -1;
+  for (const o of document.querySelectorAll('#growth [data-r]')) o.setAttribute('aria-pressed', String(o === b));
+  chart();
+});
+new ResizeObserver(() => { if (D) chart(); }).observe($('#gplot'));
 
 // ---- search: a txid or its first characters, a block height, or a block hash
 let hits = [], hi = 0;
@@ -504,7 +668,11 @@ $('#panel').addEventListener('click', async ev => {
     catch { live('Copying is blocked here: select the text to copy it.'); }
     return;
   }
-  if (ev.target.closest('[data-back]')) { const t = $(`#panel [data-t="${CSS.escape(openT)}"]`); t?.scrollIntoView({block: 'center', behavior: reduced() ? 'auto' : 'smooth'}); t?.focus({preventScroll: true}); return; }
+  const tp = ev.target.closest('[data-tp]'); if (tp) { txpage(+tp.dataset.tp); return; }
+  if (ev.target.closest('[data-back]')) {
+    const b = blockOf(openB), i = b ? b.txs.findIndex(e => e.id === openT) : -1;
+    if (i >= 0 && Math.floor(i / PER) !== tpage) { tpage = Math.floor(i / PER); $('#txs').innerHTML = txlist(b); }   // paged away from it
+    const t = $(`#panel [data-t="${CSS.escape(openT)}"]`); t?.scrollIntoView({block: 'center', behavior: reduced() ? 'auto' : 'smooth'}); t?.focus({preventScroll: true}); return; }
   const t = ev.target.closest('.tx'); if (t) { select(openB, t.dataset.t, {focus: 'tx', scrollTx: true}); return; }
   const j = ev.target.closest('[data-go]');
   if (j) { const e = allTx().find(x => x.id === j.dataset.go); if (e) go({e}); }
@@ -554,7 +722,7 @@ async function load() {
   if (D.sample_note) { $('#sample').textContent = D.sample_note; $('#sample').classList.remove('hidden'); }
   // set by the builder (tools/pqsb_app.py) when it serves this page: the index could not be fetched, or only an older copy
   if (D.load_error) { $('#err').textContent = `Could not get the explorer's index: ${D.load_error}.`; $('#err').classList.remove('hidden'); }
-  build(); header(); lastPer = perPage();
+  build(); series(); header(); lastPer = perPage(); chart();
   if (!fromHash(asked, {push: false})) {                     // the link's block or transaction, else the newest block
     const k = newestKey() || (BLOCKS[0] && BLOCKS[0].key);
     if (k) select(k, null, {url: false}); else strip();
