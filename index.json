@@ -1,17 +1,13 @@
 {
  "version": 1,
  "chain": "main",
- "updated": 1796974390,
+ "updated": 1796975614,
  "start_height": 978243,
  "tip": {
-  "height": 979657,
-  "hash": "000000000000000000011dfc32bb2a25f4e863f324a73a98313f528c671979ec"
+  "height": 979658,
+  "hash": "000000000000000000003f44fdb51816e1db75c7fa9ea41190b0f846307acaa4"
  },
  "recent_blocks": [
-  [
-   979646,
-   "0000000000000000000017be9077ad1e53f8821c78545c716b2e6d35066e6e2e"
-  ],
   [
    979647,
    "000000000000000000008decb15fa565d8018c2cd00ab6ab178a866e6c0091a0"
@@ -55,6 +51,10 @@
   [
    979657,
    "000000000000000000011dfc32bb2a25f4e863f324a73a98313f528c671979ec"
+  ],
+  [
+   979658,
+   "000000000000000000003f44fdb51816e1db75c7fa9ea41190b0f846307acaa4"
   ]
  ],
  "entries": [
@@ -585552,6 +585552,53 @@
    }
   },
   {
+   "id": "8f214f03efe3ac8f4d25ed79d5371628f194cd05a4eba9e287c2ce1ad2210ba1:funding:1",
+   "txid": "8f214f03efe3ac8f4d25ed79d5371628f194cd05a4eba9e287c2ce1ad2210ba1",
+   "kind": "funding",
+   "n": 1,
+   "mode": "segwit",
+   "layout": "unknown",
+   "level": null,
+   "D": [
+    56,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59
+   ],
+   "forgery_bits": null,
+   "script_bytes": 2686,
+   "script_ops": 201,
+   "script_sha256": "0a81fb5523de50b0201d78db76413698bf1efc0f075f43f390933515c193208e",
+   "height": 979657,
+   "block_hash": "000000000000000000011dfc32bb2a25f4e863f324a73a98313f528c671979ec",
+   "position": 999,
+   "time": 1796974022,
+   "miner": {
+    "tag": "Mined by Luxor",
+    "pool": "Luxor"
+   },
+   "fee": 343,
+   "vsize": 153,
+   "fee_rate": 2.24,
+   "value": 5000,
+   "out_value": 265878,
+   "spent_by": {
+    "txid": "386d05af5448f6c0c6546dcd32db5c8e83f35e2c22eb6e37383ca8714c16d743",
+    "input": 0,
+    "height": 979658
+   },
+   "derived": true,
+   "details": {},
+   "checks": {
+    "script_hash": true
+   },
+   "ok": true
+  },
+  {
    "id": "c55039a203165ad0176fe353d89b5ebfe4e977c37fba4d3b816d525ec1079947:spend:0",
    "txid": "c55039a203165ad0176fe353d89b5ebfe4e977c37fba4d3b816d525ec1079947",
    "kind": "spend",
@@ -585762,6 +585809,59 @@
      59,
      59
     ]
+   }
+  },
+  {
+   "id": "386d05af5448f6c0c6546dcd32db5c8e83f35e2c22eb6e37383ca8714c16d743:spend:0",
+   "txid": "386d05af5448f6c0c6546dcd32db5c8e83f35e2c22eb6e37383ca8714c16d743",
+   "kind": "spend",
+   "n": 0,
+   "mode": "segwit",
+   "layout": "unknown",
+   "level": null,
+   "D": [
+    56,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59
+   ],
+   "forgery_bits": null,
+   "script_bytes": 2686,
+   "script_ops": 201,
+   "script_sha256": "0a81fb5523de50b0201d78db76413698bf1efc0f075f43f390933515c193208e",
+   "height": 979658,
+   "block_hash": "000000000000000000003f44fdb51816e1db75c7fa9ea41190b0f846307acaa4",
+   "position": 1825,
+   "time": 1796975319,
+   "miner": {
+    "tag": "k| MARA Made in USA |v05",
+    "pool": "MARA Pool"
+   },
+   "fee": 2360,
+   "vsize": 1180,
+   "out_value": 2640,
+   "value": 5000,
+   "fee_rate": 2.0,
+   "funding": {
+    "txid": "8f214f03efe3ac8f4d25ed79d5371628f194cd05a4eba9e287c2ce1ad2210ba1",
+    "vout": 1,
+    "height": 979657
+   },
+   "checks": {
+    "script_hash": true,
+    "relay": true,
+    "model": false,
+    "consensus": true
+   },
+   "ok": false,
+   "details": {
+    "witness_items": 45,
+    "witness_bytes": 4339,
+    "model": "opcode 94 not modelled"
    }
   }
  ],
