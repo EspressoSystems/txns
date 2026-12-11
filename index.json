@@ -1,33 +1,13 @@
 {
  "version": 1,
  "chain": "main",
- "updated": 1796991518,
+ "updated": 1796995278,
  "start_height": 978243,
  "tip": {
-  "height": 979681,
-  "hash": "000000000000000000005c4c0b193eb7a6042c4fe533e7a510f080533c3a801f"
+  "height": 979686,
+  "hash": "0000000000000000000122bd54e1fcea244d8b434845039d3fa67cc349918073"
  },
  "recent_blocks": [
-  [
-   979670,
-   "00000000000000000000649e1392cc02ef4b253adea24a3afcb5a6ab0d0abe8f"
-  ],
-  [
-   979671,
-   "00000000000000000000658e826a4abb550fb393cc02e7805a88dcd27854fe43"
-  ],
-  [
-   979672,
-   "0000000000000000000071612fff175b4dcb5d010b38dc3b74b54a7c75794c98"
-  ],
-  [
-   979673,
-   "000000000000000000016dad2a23758cc386699cc45636300bc24fce31ed908f"
-  ],
-  [
-   979674,
-   "000000000000000000000001c94f397b2797796364ab40bd20cdcb1b4fdddbb5"
-  ],
   [
    979675,
    "000000000000000000004ba67acf284a210dd530ff186dd5196c153b816e52e2"
@@ -55,6 +35,26 @@
   [
    979681,
    "000000000000000000005c4c0b193eb7a6042c4fe533e7a510f080533c3a801f"
+  ],
+  [
+   979682,
+   "0000000000000000000198e20d5213fdcb46a80c1ad25a76251a4ad58b22a3a2"
+  ],
+  [
+   979683,
+   "000000000000000000017d589b5e6fe7423d7c74d7db7dffc18f1cc791679071"
+  ],
+  [
+   979684,
+   "0000000000000000000058d46eb25b6f32b51a533aad74f61546e0596154031a"
+  ],
+  [
+   979685,
+   "00000000000000000000e2119da213e2ab61c606fbb167397ab929b6bf1a8100"
+  ],
+  [
+   979686,
+   "0000000000000000000122bd54e1fcea244d8b434845039d3fa67cc349918073"
   ]
  ],
  "entries": [
@@ -120083,6 +120083,54 @@
     "txid": "5a0cb7dd7eb1b39f6e681cfd4b92c8c978dc538b8e1ee36fe7e20b79cb5e582c",
     "input": 0,
     "height": 979644
+   },
+   "derived": true,
+   "details": {},
+   "checks": {
+    "script_hash": true
+   },
+   "ok": true
+  },
+  {
+   "id": "dfbc613351d96c0fd64b8a720dd9433c8190f8db3713b1a1548ae2518b509091:funding:92",
+   "txid": "dfbc613351d96c0fd64b8a720dd9433c8190f8db3713b1a1548ae2518b509091",
+   "kind": "funding",
+   "n": 92,
+   "mode": "segwit",
+   "layout": "p2wsh-pins",
+   "level": 80,
+   "D": [
+    56,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59
+   ],
+   "forgery_bits": 80.09,
+   "script_bytes": 1985,
+   "script_ops": 201,
+   "script_sha256": "37dbb4a978d2bf3f017ead51f412e4e78416029269c4c60f32e4f381493957a8",
+   "height": 978977,
+   "block_hash": "0000000000000000000132f06e24dba6af0d269f30565790e93dbb6598845f3d",
+   "position": 1732,
+   "time": 1796536100,
+   "miner": {
+    "tag": "aqi7 /F2Pool/b",
+    "pool": "F2Pool"
+   },
+   "fee": 49928,
+   "vsize": 12482,
+   "fee_rate": 4.0,
+   "value": 5000,
+   "out_value": 500000,
+   "spent_by": {
+    "txid": "b5e72e95a9b228380bfc94e7ca75248cad1a7441e88c4a8daaaa059df90ed040",
+    "input": 0,
+    "height": 979686
    },
    "derived": true,
    "details": {},
@@ -591064,6 +591112,77 @@
    "details": {
     "witness_items": 51,
     "witness_bytes": 3854,
+    "model": "accepted",
+    "arrangements": 120,
+    "cutoff": 120,
+    "forgery_bits_spend": 80.09,
+    "t_lengths": [
+     56,
+     59,
+     59,
+     59,
+     59,
+     59,
+     59,
+     59,
+     59
+    ]
+   }
+  },
+  {
+   "id": "b5e72e95a9b228380bfc94e7ca75248cad1a7441e88c4a8daaaa059df90ed040:spend:0",
+   "txid": "b5e72e95a9b228380bfc94e7ca75248cad1a7441e88c4a8daaaa059df90ed040",
+   "kind": "spend",
+   "n": 0,
+   "mode": "segwit",
+   "layout": "p2wsh-pins",
+   "level": 80,
+   "D": [
+    56,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59
+   ],
+   "forgery_bits": 80.09,
+   "script_bytes": 1985,
+   "script_ops": 201,
+   "script_sha256": "37dbb4a978d2bf3f017ead51f412e4e78416029269c4c60f32e4f381493957a8",
+   "height": 979686,
+   "block_hash": "0000000000000000000122bd54e1fcea244d8b434845039d3fa67cc349918073",
+   "position": 2697,
+   "time": 1796994904,
+   "miner": {
+    "tag": "k| MARA Made in USA |v05",
+    "pool": "MARA Pool"
+   },
+   "fee": 1061,
+   "vsize": 1060,
+   "out_value": 3939,
+   "value": 5000,
+   "fee_rate": 1.0,
+   "funding": {
+    "txid": "dfbc613351d96c0fd64b8a720dd9433c8190f8db3713b1a1548ae2518b509091",
+    "vout": 92,
+    "height": 978977
+   },
+   "checks": {
+    "script_hash": true,
+    "relay": true,
+    "model": true,
+    "consensus": true,
+    "rebuilt": true,
+    "arrangements": true,
+    "t_lengths": true
+   },
+   "ok": true,
+   "details": {
+    "witness_items": 51,
+    "witness_bytes": 3855,
     "model": "accepted",
     "arrangements": 120,
     "cutoff": 120,
