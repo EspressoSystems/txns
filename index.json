@@ -1,25 +1,13 @@
 {
  "version": 1,
  "chain": "main",
- "updated": 1797079998,
+ "updated": 1797082506,
  "start_height": 978243,
  "tip": {
-  "height": 979815,
-  "hash": "00000000000000000000869681dd097f63cebb70ad5111e0fd6248dbf082410a"
+  "height": 979818,
+  "hash": "00000000000000000001b7f5c648f57a167b7ccba10da351420674ad37ceab10"
  },
  "recent_blocks": [
-  [
-   979804,
-   "0000000000000000000043ccd4da8fcff9e0681f9ac23fdd14b6c369982419ab"
-  ],
-  [
-   979805,
-   "00000000000000000002107fe4ecb63fd4a100533a1667a322cd60bc8148d366"
-  ],
-  [
-   979806,
-   "00000000000000000000f04b7a582e4f32fb887f7c457318675090522540e8f7"
-  ],
   [
    979807,
    "0000000000000000000010fd6f3c9d9c7c8461c39ea2d5be53c94cbd8a5218d8"
@@ -55,6 +43,18 @@
   [
    979815,
    "00000000000000000000869681dd097f63cebb70ad5111e0fd6248dbf082410a"
+  ],
+  [
+   979816,
+   "00000000000000000000d610f0ddf32b63036283feaf55fad564f9f114eb526d"
+  ],
+  [
+   979817,
+   "00000000000000000000113d9fd1db28b7a49168f63a0bf712fa932b71ef1cbc"
+  ],
+  [
+   979818,
+   "00000000000000000001b7f5c648f57a167b7ccba10da351420674ad37ceab10"
   ]
  ],
  "entries": [
@@ -212571,6 +212571,54 @@
     "txid": "6806306cbbd848a766991014ca092fbbdfbf816ee5964493f11de986c6ac34e7",
     "input": 0,
     "height": 979272
+   },
+   "derived": true,
+   "details": {},
+   "checks": {
+    "script_hash": true
+   },
+   "ok": true
+  },
+  {
+   "id": "4d7930044d011b7d006a8bca2950cca92155e9454d93fa2fb543c6cba591c0a7:funding:0",
+   "txid": "4d7930044d011b7d006a8bca2950cca92155e9454d93fa2fb543c6cba591c0a7",
+   "kind": "funding",
+   "n": 0,
+   "mode": "segwit",
+   "layout": "p2wsh-pins",
+   "level": 80,
+   "D": [
+    56,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59
+   ],
+   "forgery_bits": 80.09,
+   "script_bytes": 1985,
+   "script_ops": 201,
+   "script_sha256": "11af308d97d27d3a8e4b9eb7179ab1b949b04ea3309a86d9e88edf027057ecb1",
+   "height": 979086,
+   "block_hash": "0000000000000000000095f5b1d18f880f55f8a40984e54a5b84f71817c2b69d",
+   "position": 2592,
+   "time": 1796602028,
+   "miner": {
+    "tag": "/Foundry USA Pool #dropgold/+",
+    "pool": "Foundry USA"
+   },
+   "fee": 320,
+   "vsize": 266,
+   "fee_rate": 1.2,
+   "value": 2546,
+   "out_value": 2546,
+   "spent_by": {
+    "txid": "f6b60b0adb3e319d1466df141e7f299f09fae7a43b19db1fbb45fa869034c142",
+    "input": 0,
+    "height": 979818
    },
    "derived": true,
    "details": {},
@@ -597536,6 +597584,77 @@
     "witness_items": 45,
     "witness_bytes": 4338,
     "model": "opcode 94 not modelled"
+   }
+  },
+  {
+   "id": "f6b60b0adb3e319d1466df141e7f299f09fae7a43b19db1fbb45fa869034c142:spend:0",
+   "txid": "f6b60b0adb3e319d1466df141e7f299f09fae7a43b19db1fbb45fa869034c142",
+   "kind": "spend",
+   "n": 0,
+   "mode": "segwit",
+   "layout": "p2wsh-pins",
+   "level": 80,
+   "D": [
+    56,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59
+   ],
+   "forgery_bits": 80.09,
+   "script_bytes": 1985,
+   "script_ops": 201,
+   "script_sha256": "11af308d97d27d3a8e4b9eb7179ab1b949b04ea3309a86d9e88edf027057ecb1",
+   "height": 979818,
+   "block_hash": "00000000000000000001b7f5c648f57a167b7ccba10da351420674ad37ceab10",
+   "position": 2328,
+   "time": 1797080991,
+   "miner": {
+    "tag": "Sv2/MARA",
+    "pool": null
+   },
+   "fee": 1061,
+   "vsize": 1060,
+   "out_value": 1485,
+   "value": 2546,
+   "fee_rate": 1.0,
+   "funding": {
+    "txid": "4d7930044d011b7d006a8bca2950cca92155e9454d93fa2fb543c6cba591c0a7",
+    "vout": 0,
+    "height": 979086
+   },
+   "checks": {
+    "script_hash": true,
+    "relay": true,
+    "model": true,
+    "consensus": true,
+    "rebuilt": true,
+    "arrangements": true,
+    "t_lengths": true
+   },
+   "ok": true,
+   "details": {
+    "witness_items": 51,
+    "witness_bytes": 3855,
+    "model": "accepted",
+    "arrangements": 120,
+    "cutoff": 120,
+    "forgery_bits_spend": 80.09,
+    "t_lengths": [
+     56,
+     59,
+     59,
+     59,
+     59,
+     59,
+     59,
+     59,
+     59
+    ]
    }
   }
  ],
