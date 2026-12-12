@@ -1,25 +1,13 @@
 {
  "version": 1,
  "chain": "main",
- "updated": 1797038341,
+ "updated": 1797041466,
  "start_height": 978243,
  "tip": {
-  "height": 979738,
-  "hash": "00000000000000000000196d0dcecc88fadd21fe4cdc1a92417c44da305a8055"
+  "height": 979741,
+  "hash": "0000000000000000000181ab326605069ae2b383d8ba14e5c58df92522c435de"
  },
  "recent_blocks": [
-  [
-   979727,
-   "00000000000000000000e724c0ac8b5c853987e8e6e90d7d0f9f3ac071456c65"
-  ],
-  [
-   979728,
-   "00000000000000000001d7ca6938a0272021a9b7c29ea54741800004dac19e0d"
-  ],
-  [
-   979729,
-   "00000000000000000000a6d62afbb9e7de8b3cc52b6091e5fbc1c9204a58565b"
-  ],
   [
    979730,
    "00000000000000000000c7344061b0aa16b212e9ce60e1abda327bc4f90f2382"
@@ -55,6 +43,18 @@
   [
    979738,
    "00000000000000000000196d0dcecc88fadd21fe4cdc1a92417c44da305a8055"
+  ],
+  [
+   979739,
+   "000000000000000000006d5cfbf5085b64c0d5ba730fad1f08c5debb1ded243e"
+  ],
+  [
+   979740,
+   "00000000000000000001cd9874b2a48f2ab8f84ca2d6f5d55485e1b5aeabb7f0"
+  ],
+  [
+   979741,
+   "0000000000000000000181ab326605069ae2b383d8ba14e5c58df92522c435de"
   ]
  ],
  "entries": [
@@ -592316,6 +592316,125 @@
    "details": {
     "witness_items": 51,
     "witness_bytes": 3856,
+    "model": "accepted",
+    "arrangements": 120,
+    "cutoff": 120,
+    "forgery_bits_spend": 80.09,
+    "t_lengths": [
+     56,
+     59,
+     59,
+     59,
+     59,
+     59,
+     59,
+     59,
+     59
+    ]
+   }
+  },
+  {
+   "id": "cb7b16d5fb35cfbdfdf23cfbc28a8b181fdd478ca3b7cc551cbc17f937afb7de:funding:0",
+   "txid": "cb7b16d5fb35cfbdfdf23cfbc28a8b181fdd478ca3b7cc551cbc17f937afb7de",
+   "kind": "funding",
+   "n": 0,
+   "mode": "segwit",
+   "layout": "p2wsh-pins",
+   "level": 80,
+   "D": [
+    56,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59
+   ],
+   "forgery_bits": 80.09,
+   "script_bytes": 1985,
+   "script_ops": 201,
+   "script_sha256": "346761ffd04d12bdf9393e59f332d3250e23fab9ab8e41b77b18d82412b19208",
+   "height": 979740,
+   "block_hash": "00000000000000000001cd9874b2a48f2ab8f84ca2d6f5d55485e1b5aeabb7f0",
+   "position": 501,
+   "time": 1797040252,
+   "miner": {
+    "tag": "/NiceHash EasyMining/",
+    "pool": "NiceHash"
+   },
+   "fee": 1368,
+   "vsize": 258,
+   "fee_rate": 5.3,
+   "value": 13000,
+   "out_value": 13000,
+   "spent_by": {
+    "txid": "8cb80441d94d010667a67f5ae63b58cef5aac399c2ef2db3727a249d6afb8592",
+    "input": 0,
+    "height": 979741
+   },
+   "derived": true,
+   "details": {},
+   "checks": {
+    "script_hash": true
+   },
+   "ok": true
+  },
+  {
+   "id": "8cb80441d94d010667a67f5ae63b58cef5aac399c2ef2db3727a249d6afb8592:spend:0",
+   "txid": "8cb80441d94d010667a67f5ae63b58cef5aac399c2ef2db3727a249d6afb8592",
+   "kind": "spend",
+   "n": 0,
+   "mode": "segwit",
+   "layout": "p2wsh-pins",
+   "level": 80,
+   "D": [
+    56,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59
+   ],
+   "forgery_bits": 80.09,
+   "script_bytes": 1985,
+   "script_ops": 201,
+   "script_sha256": "346761ffd04d12bdf9393e59f332d3250e23fab9ab8e41b77b18d82412b19208",
+   "height": 979741,
+   "block_hash": "0000000000000000000181ab326605069ae2b383d8ba14e5c58df92522c435de",
+   "position": 918,
+   "time": 1797041070,
+   "miner": {
+    "tag": "Mined by AntPool965>",
+    "pool": "AntPool"
+   },
+   "fee": 4292,
+   "vsize": 1072,
+   "out_value": 8708,
+   "value": 13000,
+   "fee_rate": 4.0,
+   "funding": {
+    "txid": "cb7b16d5fb35cfbdfdf23cfbc28a8b181fdd478ca3b7cc551cbc17f937afb7de",
+    "vout": 0,
+    "height": 979740
+   },
+   "checks": {
+    "script_hash": true,
+    "relay": true,
+    "model": true,
+    "consensus": true,
+    "rebuilt": true,
+    "arrangements": true,
+    "t_lengths": true
+   },
+   "ok": true,
+   "details": {
+    "witness_items": 51,
+    "witness_bytes": 3854,
     "model": "accepted",
     "arrangements": 120,
     "cutoff": 120,
