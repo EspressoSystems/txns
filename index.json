@@ -1,25 +1,13 @@
 {
  "version": 1,
  "chain": "main",
- "updated": 1797044982,
+ "updated": 1797047532,
  "start_height": 978243,
  "tip": {
-  "height": 979746,
-  "hash": "00000000000000000000ca085512da28b8edf4967f7f7022a67835d6a61d5bf0"
+  "height": 979749,
+  "hash": "000000000000000000011051417b5e6c140b28e919cbc67a0edc774ecdf9e268"
  },
  "recent_blocks": [
-  [
-   979735,
-   "000000000000000000017e6ad5d753ba20911b8573a19510e99557f3700c42b8"
-  ],
-  [
-   979736,
-   "00000000000000000001e6c21209acc1969d91b9d800a347723b78cf9debfc95"
-  ],
-  [
-   979737,
-   "000000000000000000010771a7c8d6241a90c7c4f593e3fc20baf2e668b133e4"
-  ],
   [
    979738,
    "00000000000000000000196d0dcecc88fadd21fe4cdc1a92417c44da305a8055"
@@ -55,6 +43,18 @@
   [
    979746,
    "00000000000000000000ca085512da28b8edf4967f7f7022a67835d6a61d5bf0"
+  ],
+  [
+   979747,
+   "000000000000000000007da11320a2f8587e7788fb4d81ed2f92cfc4edb0ce6f"
+  ],
+  [
+   979748,
+   "000000000000000000002f4d845186e6bf1b122b40e4510e173fca014d873dbd"
+  ],
+  [
+   979749,
+   "000000000000000000011051417b5e6c140b28e919cbc67a0edc774ecdf9e268"
   ]
  ],
  "entries": [
@@ -592644,6 +592644,54 @@
    }
   },
   {
+   "id": "b895d11686b60526304172f32c3dac314f408e22549204b8bc1119d75138117b:funding:0",
+   "txid": "b895d11686b60526304172f32c3dac314f408e22549204b8bc1119d75138117b",
+   "kind": "funding",
+   "n": 0,
+   "mode": "segwit",
+   "layout": "p2wsh-pins",
+   "level": 80,
+   "D": [
+    56,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59
+   ],
+   "forgery_bits": 80.09,
+   "script_bytes": 1985,
+   "script_ops": 201,
+   "script_sha256": "ffcc26886911aeaefbaefe9c4a400a7174509a88c5867214751a1e09a57bd954",
+   "height": 979743,
+   "block_hash": "00000000000000000001bc39436e77aa3b5841169390461baada9b2754395118",
+   "position": 1633,
+   "time": 1797042499,
+   "miner": {
+    "tag": "Mined by AntPool965>",
+    "pool": "AntPool"
+   },
+   "fee": 224,
+   "vsize": 112,
+   "fee_rate": 2.0,
+   "value": 43861,
+   "out_value": 43861,
+   "spent_by": {
+    "txid": "51406de58caa0791bb855b7c9ad82ca3949d14b84fc1d1be4c2aab44513e73a1",
+    "input": 0,
+    "height": 979748
+   },
+   "derived": true,
+   "details": {},
+   "checks": {
+    "script_hash": true
+   },
+   "ok": true
+  },
+  {
    "id": "1fb2fe4b36c137beed62d7a6980738e5301709551470b746d693c979e373bfd8:spend:3",
    "txid": "1fb2fe4b36c137beed62d7a6980738e5301709551470b746d693c979e373bfd8",
    "kind": "spend",
@@ -592892,6 +592940,77 @@
    "details": {
     "witness_items": 51,
     "witness_bytes": 3856,
+    "model": "accepted",
+    "arrangements": 120,
+    "cutoff": 120,
+    "forgery_bits_spend": 80.09,
+    "t_lengths": [
+     56,
+     59,
+     59,
+     59,
+     59,
+     59,
+     59,
+     59,
+     59
+    ]
+   }
+  },
+  {
+   "id": "51406de58caa0791bb855b7c9ad82ca3949d14b84fc1d1be4c2aab44513e73a1:spend:0",
+   "txid": "51406de58caa0791bb855b7c9ad82ca3949d14b84fc1d1be4c2aab44513e73a1",
+   "kind": "spend",
+   "n": 0,
+   "mode": "segwit",
+   "layout": "p2wsh-pins",
+   "level": 80,
+   "D": [
+    56,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59
+   ],
+   "forgery_bits": 80.09,
+   "script_bytes": 1985,
+   "script_ops": 201,
+   "script_sha256": "ffcc26886911aeaefbaefe9c4a400a7174509a88c5867214751a1e09a57bd954",
+   "height": 979748,
+   "block_hash": "000000000000000000002f4d845186e6bf1b122b40e4510e173fca014d873dbd",
+   "position": 963,
+   "time": 1797047143,
+   "miner": {
+    "tag": "Mined by Luxor",
+    "pool": "Luxor"
+   },
+   "fee": 2122,
+   "vsize": 1060,
+   "out_value": 41739,
+   "value": 43861,
+   "fee_rate": 2.0,
+   "funding": {
+    "txid": "b895d11686b60526304172f32c3dac314f408e22549204b8bc1119d75138117b",
+    "vout": 0,
+    "height": 979743
+   },
+   "checks": {
+    "script_hash": true,
+    "relay": true,
+    "model": true,
+    "consensus": true,
+    "rebuilt": true,
+    "arrangements": true,
+    "t_lengths": true
+   },
+   "ok": true,
+   "details": {
+    "witness_items": 51,
+    "witness_bytes": 3855,
     "model": "accepted",
     "arrangements": 120,
     "cutoff": 120,
