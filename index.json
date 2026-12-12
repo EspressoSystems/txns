@@ -1,33 +1,13 @@
 {
  "version": 1,
  "chain": "main",
- "updated": 1797082506,
+ "updated": 1797083685,
  "start_height": 978243,
  "tip": {
-  "height": 979818,
-  "hash": "00000000000000000001b7f5c648f57a167b7ccba10da351420674ad37ceab10"
+  "height": 979823,
+  "hash": "00000000000000000000bf709008ad70b6d75d679da4b1c9e5febf8a7f460e81"
  },
  "recent_blocks": [
-  [
-   979807,
-   "0000000000000000000010fd6f3c9d9c7c8461c39ea2d5be53c94cbd8a5218d8"
-  ],
-  [
-   979808,
-   "00000000000000000001b09e5393ac5a576b625c925879ea7aaac0fe0bab4a98"
-  ],
-  [
-   979809,
-   "0000000000000000000176f0778fa9cb360cc306420dffaba12519e0aec8aa0e"
-  ],
-  [
-   979810,
-   "000000000000000000007c79eb7e4f615b3908e5927b76044f548927c8309081"
-  ],
-  [
-   979811,
-   "00000000000000000001ff75e57e2fc175c57daabcec67d15537c0d7c00c3494"
-  ],
   [
    979812,
    "000000000000000000005e82a5226313be8b699c93b83e2a4903541078a7bcd5"
@@ -55,6 +35,26 @@
   [
    979818,
    "00000000000000000001b7f5c648f57a167b7ccba10da351420674ad37ceab10"
+  ],
+  [
+   979819,
+   "000000000000000000008a98d556154a7e361d13667fdc8c1b4830551e8e1b27"
+  ],
+  [
+   979820,
+   "0000000000000000000019e3f260aac5abf00901534e074e2fbb316730edbb41"
+  ],
+  [
+   979821,
+   "0000000000000000000067f9baa3c25083f0302c0693d1594ea7c852ed61cca0"
+  ],
+  [
+   979822,
+   "00000000000000000001652fb156c79aeebf013dd3277606ffae3b17ab8a49ea"
+  ],
+  [
+   979823,
+   "00000000000000000000bf709008ad70b6d75d679da4b1c9e5febf8a7f460e81"
   ]
  ],
  "entries": [
@@ -597626,6 +597626,125 @@
     "txid": "4d7930044d011b7d006a8bca2950cca92155e9454d93fa2fb543c6cba591c0a7",
     "vout": 0,
     "height": 979086
+   },
+   "checks": {
+    "script_hash": true,
+    "relay": true,
+    "model": true,
+    "consensus": true,
+    "rebuilt": true,
+    "arrangements": true,
+    "t_lengths": true
+   },
+   "ok": true,
+   "details": {
+    "witness_items": 51,
+    "witness_bytes": 3855,
+    "model": "accepted",
+    "arrangements": 120,
+    "cutoff": 120,
+    "forgery_bits_spend": 80.09,
+    "t_lengths": [
+     56,
+     59,
+     59,
+     59,
+     59,
+     59,
+     59,
+     59,
+     59
+    ]
+   }
+  },
+  {
+   "id": "78b0e1dbd9edccfb3818f9fcbf4a08957403321f9341559c81f7e349b05716a7:funding:0",
+   "txid": "78b0e1dbd9edccfb3818f9fcbf4a08957403321f9341559c81f7e349b05716a7",
+   "kind": "funding",
+   "n": 0,
+   "mode": "segwit",
+   "layout": "p2wsh-pins",
+   "level": 80,
+   "D": [
+    56,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59
+   ],
+   "forgery_bits": 80.09,
+   "script_bytes": 1985,
+   "script_ops": 201,
+   "script_sha256": "d3669cf7364a1991ee4707c59890c574520510ef8bd1b8739221783a48d03f4e",
+   "height": 979818,
+   "block_hash": "00000000000000000001b7f5c648f57a167b7ccba10da351420674ad37ceab10",
+   "position": 2386,
+   "time": 1797080991,
+   "miner": {
+    "tag": "Sv2/MARA",
+    "pool": null
+   },
+   "fee": 124,
+   "vsize": 122,
+   "fee_rate": 1.02,
+   "value": 19876,
+   "out_value": 19876,
+   "spent_by": {
+    "txid": "93ba5ecae2752d3bea2f74df08152f9d8b77922da3b005565cfaa9c0b4e9c7ba",
+    "input": 0,
+    "height": 979821
+   },
+   "derived": true,
+   "details": {},
+   "checks": {
+    "script_hash": true
+   },
+   "ok": true
+  },
+  {
+   "id": "93ba5ecae2752d3bea2f74df08152f9d8b77922da3b005565cfaa9c0b4e9c7ba:spend:0",
+   "txid": "93ba5ecae2752d3bea2f74df08152f9d8b77922da3b005565cfaa9c0b4e9c7ba",
+   "kind": "spend",
+   "n": 0,
+   "mode": "segwit",
+   "layout": "p2wsh-pins",
+   "level": 80,
+   "D": [
+    56,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59
+   ],
+   "forgery_bits": 80.09,
+   "script_bytes": 1985,
+   "script_ops": 201,
+   "script_sha256": "d3669cf7364a1991ee4707c59890c574520510ef8bd1b8739221783a48d03f4e",
+   "height": 979821,
+   "block_hash": "0000000000000000000067f9baa3c25083f0302c0693d1594ea7c852ed61cca0",
+   "position": 354,
+   "time": 1797083200,
+   "miner": {
+    "tag": "@P/Foundry USA Pool #dropgold/&",
+    "pool": "Foundry USA"
+   },
+   "fee": 2122,
+   "vsize": 1060,
+   "out_value": 17754,
+   "value": 19876,
+   "fee_rate": 2.0,
+   "funding": {
+    "txid": "78b0e1dbd9edccfb3818f9fcbf4a08957403321f9341559c81f7e349b05716a7",
+    "vout": 0,
+    "height": 979818
    },
    "checks": {
     "script_hash": true,
