@@ -1,25 +1,13 @@
 {
  "version": 1,
  "chain": "main",
- "updated": 1797147143,
+ "updated": 1797147647,
  "start_height": 978243,
  "tip": {
-  "height": 979942,
-  "hash": "000000000000000000015304a11e150706f32b6f390b3d80be7e5149ecb335b6"
+  "height": 979945,
+  "hash": "000000000000000000007dd72592172bd19387c656fa4d4e5bb3558041fb792d"
  },
  "recent_blocks": [
-  [
-   979931,
-   "00000000000000000001c60534e6f22f271c1619664e2fdda5011f35543e8519"
-  ],
-  [
-   979932,
-   "000000000000000000002171e2f555ccc4014dc1b5f4824ed93e23283c48af46"
-  ],
-  [
-   979933,
-   "00000000000000000000f938d3dbd079bf48771d563a96f9896653e96056e2a9"
-  ],
   [
    979934,
    "00000000000000000000da8a7d5e633d193cde9222751105c633c7ddc59cd0ed"
@@ -55,6 +43,18 @@
   [
    979942,
    "000000000000000000015304a11e150706f32b6f390b3d80be7e5149ecb335b6"
+  ],
+  [
+   979943,
+   "000000000000000000005549522f2a0495629ca7b47bd58af11d49fa20edafd8"
+  ],
+  [
+   979944,
+   "00000000000000000001e7424b5da3998d53302b741c24f0a1da812a87e2519a"
+  ],
+  [
+   979945,
+   "000000000000000000007dd72592172bd19387c656fa4d4e5bb3558041fb792d"
   ]
  ],
  "entries": [
@@ -653433,6 +653433,125 @@
     "witness_items": 45,
     "witness_bytes": 4337,
     "model": "opcode 94 not modelled"
+   }
+  },
+  {
+   "id": "0cd369d7f51785a343fed8887c0e3d1f95b351f66e004df4b462b313b475e03a:funding:0",
+   "txid": "0cd369d7f51785a343fed8887c0e3d1f95b351f66e004df4b462b313b475e03a",
+   "kind": "funding",
+   "n": 0,
+   "mode": "segwit",
+   "layout": "p2wsh-pins",
+   "level": 80,
+   "D": [
+    56,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59
+   ],
+   "forgery_bits": 80.09,
+   "script_bytes": 1985,
+   "script_ops": 201,
+   "script_sha256": "01a8e1fc350abf044fd23d1d247a39955917b618aea0a9e2c6b18b7a1ff10665",
+   "height": 979942,
+   "block_hash": "000000000000000000015304a11e150706f32b6f390b3d80be7e5149ecb335b6",
+   "position": 140,
+   "time": 1797146760,
+   "miner": {
+    "tag": "k| MARA Made in USA |v05",
+    "pool": "MARA Pool"
+   },
+   "fee": 500,
+   "vsize": 111,
+   "fee_rate": 4.5,
+   "value": 47500,
+   "out_value": 47500,
+   "spent_by": {
+    "txid": "fec26320965c25b83b154cb18bc28e718ef7dbe353926cc24fd1e049a8464e59",
+    "input": 0,
+    "height": 979943
+   },
+   "derived": true,
+   "details": {},
+   "checks": {
+    "script_hash": true
+   },
+   "ok": true
+  },
+  {
+   "id": "fec26320965c25b83b154cb18bc28e718ef7dbe353926cc24fd1e049a8464e59:spend:0",
+   "txid": "fec26320965c25b83b154cb18bc28e718ef7dbe353926cc24fd1e049a8464e59",
+   "kind": "spend",
+   "n": 0,
+   "mode": "segwit",
+   "layout": "p2wsh-pins",
+   "level": 80,
+   "D": [
+    56,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59
+   ],
+   "forgery_bits": 80.09,
+   "script_bytes": 1985,
+   "script_ops": 201,
+   "script_sha256": "01a8e1fc350abf044fd23d1d247a39955917b618aea0a9e2c6b18b7a1ff10665",
+   "height": 979943,
+   "block_hash": "000000000000000000005549522f2a0495629ca7b47bd58af11d49fa20edafd8",
+   "position": 566,
+   "time": 1797147394,
+   "miner": {
+    "tag": "/slush/",
+    "pool": "Braiins Pool"
+   },
+   "fee": 2000,
+   "vsize": 1072,
+   "out_value": 45500,
+   "value": 47500,
+   "fee_rate": 1.87,
+   "funding": {
+    "txid": "0cd369d7f51785a343fed8887c0e3d1f95b351f66e004df4b462b313b475e03a",
+    "vout": 0,
+    "height": 979942
+   },
+   "checks": {
+    "script_hash": true,
+    "relay": true,
+    "model": true,
+    "consensus": true,
+    "rebuilt": true,
+    "arrangements": true,
+    "t_lengths": true
+   },
+   "ok": true,
+   "details": {
+    "witness_items": 51,
+    "witness_bytes": 3855,
+    "model": "accepted",
+    "arrangements": 120,
+    "cutoff": 120,
+    "forgery_bits_spend": 80.09,
+    "t_lengths": [
+     56,
+     59,
+     59,
+     59,
+     59,
+     59,
+     59,
+     59,
+     59
+    ]
    }
   }
  ],
