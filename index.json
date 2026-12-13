@@ -1,29 +1,13 @@
 {
  "version": 1,
  "chain": "main",
- "updated": 1797138498,
+ "updated": 1797138910,
  "start_height": 978243,
  "tip": {
-  "height": 979918,
-  "hash": "00000000000000000001271f9b4b7edbb5e9edd181e9bfa80845640bfcac9020"
+  "height": 979922,
+  "hash": "00000000000000000000378244f078cf5bfd14ed0f8c47c6ef5db2e0924637f7"
  },
  "recent_blocks": [
-  [
-   979907,
-   "000000000000000000003948ca32d19a0493ec310247f00ba8597335b99e750f"
-  ],
-  [
-   979908,
-   "00000000000000000001d138701072b9369c81b999580d964e20d355d0b622aa"
-  ],
-  [
-   979909,
-   "000000000000000000002fca8772e662542dfbf5c917d12e838e8f68e41f428c"
-  ],
-  [
-   979910,
-   "000000000000000000012ed933d918e050f2c4af4636f45f72d6555c581bc406"
-  ],
   [
    979911,
    "0000000000000000000103d61d96fee867940647438c17c0c65f53002f4c9625"
@@ -55,6 +39,22 @@
   [
    979918,
    "00000000000000000001271f9b4b7edbb5e9edd181e9bfa80845640bfcac9020"
+  ],
+  [
+   979919,
+   "00000000000000000001f531de3fbff740e28284efccba2bbca5d9a677381750"
+  ],
+  [
+   979920,
+   "000000000000000000000838d719aab0da527bc4618d4b63d683e8d7cac99b32"
+  ],
+  [
+   979921,
+   "00000000000000000000104bb79ed21f48c62d129d4f26a92ab10673a4656d01"
+  ],
+  [
+   979922,
+   "00000000000000000000378244f078cf5bfd14ed0f8c47c6ef5db2e0924637f7"
   ]
  ],
  "entries": [
@@ -652741,6 +652741,53 @@
    "ok": true
   },
   {
+   "id": "3e7bebc96729421621981aa3a42d3d6ad3883a477a173205cfedbbd9c690db93:funding:1",
+   "txid": "3e7bebc96729421621981aa3a42d3d6ad3883a477a173205cfedbbd9c690db93",
+   "kind": "funding",
+   "n": 1,
+   "mode": "segwit",
+   "layout": "unknown",
+   "level": null,
+   "D": [
+    56,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59
+   ],
+   "forgery_bits": null,
+   "script_bytes": 2686,
+   "script_ops": 201,
+   "script_sha256": "819f6443d9e90738277d661a92f9ce38f8fb3e12a2c57e4938264bb745d7693c",
+   "height": 979915,
+   "block_hash": "000000000000000000011983b4a452e9d110bfd5da5d7a3e6ca633fb259a265e",
+   "position": 318,
+   "time": 1797132506,
+   "miner": {
+    "tag": "c.1z /F2Pool/d",
+    "pool": "F2Pool"
+   },
+   "fee": 2446,
+   "vsize": 1223,
+   "fee_rate": 2.0,
+   "value": 9440,
+   "out_value": 18399,
+   "spent_by": {
+    "txid": "de9a3d32c1230180fe161e92b28635c5a7d3862c7f133e7c478e4aea524cf569",
+    "input": 0,
+    "height": 979920
+   },
+   "derived": true,
+   "details": {},
+   "checks": {
+    "script_hash": true
+   },
+   "ok": true
+  },
+  {
    "id": "3e7bebc96729421621981aa3a42d3d6ad3883a477a173205cfedbbd9c690db93:spend:0",
    "txid": "3e7bebc96729421621981aa3a42d3d6ad3883a477a173205cfedbbd9c690db93",
    "kind": "spend",
@@ -652933,6 +652980,159 @@
      59,
      59
     ]
+   }
+  },
+  {
+   "id": "590d9dc0641b0ff687cc516ef1f57ab5adaba428f0cbe7733b37464f41df9aea:funding:0",
+   "txid": "590d9dc0641b0ff687cc516ef1f57ab5adaba428f0cbe7733b37464f41df9aea",
+   "kind": "funding",
+   "n": 0,
+   "mode": "segwit",
+   "layout": "unknown",
+   "level": null,
+   "D": [
+    56,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59
+   ],
+   "forgery_bits": null,
+   "script_bytes": 2686,
+   "script_ops": 201,
+   "script_sha256": "8d1a1c9a19d61dda1e704a510bdbd6d084ff83fff967cb75143386ae55452f7d",
+   "height": 979916,
+   "block_hash": "00000000000000000000ebcd876484f3e03002b033cca38ed3cd7bd3ac815c27",
+   "position": 2910,
+   "time": 1797134661,
+   "miner": {
+    "tag": "/Foundry USA Pool #dropgold/",
+    "pool": "Foundry USA"
+   },
+   "fee": 221,
+   "vsize": 220,
+   "fee_rate": 1.0,
+   "value": 10414,
+   "out_value": 21033,
+   "spent_by": {
+    "txid": "b6fd149a667307fc56e25535b824459d3f0e9775ba52d94c51e6c870971aacda",
+    "input": 0,
+    "height": 979920
+   },
+   "derived": true,
+   "details": {},
+   "checks": {
+    "script_hash": true
+   },
+   "ok": true
+  },
+  {
+   "id": "de9a3d32c1230180fe161e92b28635c5a7d3862c7f133e7c478e4aea524cf569:spend:0",
+   "txid": "de9a3d32c1230180fe161e92b28635c5a7d3862c7f133e7c478e4aea524cf569",
+   "kind": "spend",
+   "n": 0,
+   "mode": "segwit",
+   "layout": "unknown",
+   "level": null,
+   "D": [
+    56,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59
+   ],
+   "forgery_bits": null,
+   "script_bytes": 2686,
+   "script_ops": 201,
+   "script_sha256": "819f6443d9e90738277d661a92f9ce38f8fb3e12a2c57e4938264bb745d7693c",
+   "height": 979920,
+   "block_hash": "000000000000000000000838d719aab0da527bc4618d4b63d683e8d7cac99b32",
+   "position": 1059,
+   "time": 1797138519,
+   "miner": {
+    "tag": "W(/Foundry USA Pool #dropgold/",
+    "pool": "Foundry USA"
+   },
+   "fee": 1180,
+   "vsize": 1179,
+   "out_value": 8260,
+   "value": 9440,
+   "fee_rate": 1.0,
+   "funding": {
+    "txid": "3e7bebc96729421621981aa3a42d3d6ad3883a477a173205cfedbbd9c690db93",
+    "vout": 1,
+    "height": 979915
+   },
+   "checks": {
+    "script_hash": true,
+    "relay": true,
+    "model": false,
+    "consensus": true
+   },
+   "ok": false,
+   "details": {
+    "witness_items": 45,
+    "witness_bytes": 4338,
+    "model": "opcode 94 not modelled"
+   }
+  },
+  {
+   "id": "b6fd149a667307fc56e25535b824459d3f0e9775ba52d94c51e6c870971aacda:spend:0",
+   "txid": "b6fd149a667307fc56e25535b824459d3f0e9775ba52d94c51e6c870971aacda",
+   "kind": "spend",
+   "n": 0,
+   "mode": "segwit",
+   "layout": "unknown",
+   "level": null,
+   "D": [
+    56,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59
+   ],
+   "forgery_bits": null,
+   "script_bytes": 2686,
+   "script_ops": 201,
+   "script_sha256": "8d1a1c9a19d61dda1e704a510bdbd6d084ff83fff967cb75143386ae55452f7d",
+   "height": 979920,
+   "block_hash": "000000000000000000000838d719aab0da527bc4618d4b63d683e8d7cac99b32",
+   "position": 1060,
+   "time": 1797138519,
+   "miner": {
+    "tag": "W(/Foundry USA Pool #dropgold/",
+    "pool": "Foundry USA"
+   },
+   "fee": 1180,
+   "vsize": 1179,
+   "out_value": 9234,
+   "value": 10414,
+   "fee_rate": 1.0,
+   "funding": {
+    "txid": "590d9dc0641b0ff687cc516ef1f57ab5adaba428f0cbe7733b37464f41df9aea",
+    "vout": 0,
+    "height": 979916
+   },
+   "checks": {
+    "script_hash": true,
+    "relay": true,
+    "model": false,
+    "consensus": true
+   },
+   "ok": false,
+   "details": {
+    "witness_items": 45,
+    "witness_bytes": 4338,
+    "model": "opcode 94 not modelled"
    }
   }
  ],
