@@ -1,25 +1,13 @@
 {
  "version": 1,
  "chain": "main",
- "updated": 1797197656,
+ "updated": 1797199218,
  "start_height": 978243,
  "tip": {
-  "height": 980035,
-  "hash": "00000000000000000001bb3c282d29aa7cce91db8200df76287514154516d24c"
+  "height": 980038,
+  "hash": "00000000000000000001a532105b7534143c8273ef911d5002952659db330114"
  },
  "recent_blocks": [
-  [
-   980024,
-   "00000000000000000000b86a24760e0f129eb78f6412eec09896ef648f4e797d"
-  ],
-  [
-   980025,
-   "00000000000000000001c17404f039f4f85f62771f46b82e2c6763a96fa4954b"
-  ],
-  [
-   980026,
-   "000000000000000000019d32018752a1fe2573d7976b932fb139a43deb5e7987"
-  ],
   [
    980027,
    "00000000000000000001fe49e6c584d8a1cb045208d5552777410cd433e6d0dc"
@@ -55,6 +43,18 @@
   [
    980035,
    "00000000000000000001bb3c282d29aa7cce91db8200df76287514154516d24c"
+  ],
+  [
+   980036,
+   "0000000000000000000002134794c1375b99d1d8820f3c4d96ae9007a4141940"
+  ],
+  [
+   980037,
+   "0000000000000000000019c4eb3043f3b12b68aefbaaebaaf2f0517d57757b74"
+  ],
+  [
+   980038,
+   "00000000000000000001a532105b7534143c8273ef911d5002952659db330114"
   ]
  ],
  "entries": [
@@ -283814,6 +283814,54 @@
      59
     ]
    }
+  },
+  {
+   "id": "8a6e483a4d4c7450a297fcde36d8bf177ec2d386b7ffea05a68c6e442f4e5e94:funding:0",
+   "txid": "8a6e483a4d4c7450a297fcde36d8bf177ec2d386b7ffea05a68c6e442f4e5e94",
+   "kind": "funding",
+   "n": 0,
+   "mode": "segwit",
+   "layout": "p2wsh-pins",
+   "level": 80,
+   "D": [
+    56,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59
+   ],
+   "forgery_bits": 80.09,
+   "script_bytes": 1985,
+   "script_ops": 201,
+   "script_sha256": "774728ead5c69d268867d59090069d0b160efac760e9cba8a94dbd03fc05042b",
+   "height": 979187,
+   "block_hash": "00000000000000000000b36ee079021ddc7c43517aa8fa3ba08d64effedaf75c",
+   "position": 2814,
+   "time": 1796671695,
+   "miner": {
+    "tag": "kSpiderPool/629/Lt",
+    "pool": "SpiderPool"
+   },
+   "fee": 165,
+   "vsize": 165,
+   "fee_rate": 1.0,
+   "value": 100000,
+   "out_value": 422839,
+   "spent_by": {
+    "txid": "95e72348804fb172c1ee50afa4bb3a5eb5c073906bbecd709d384f5ba229d443",
+    "input": 0,
+    "height": 980036
+   },
+   "derived": true,
+   "details": {},
+   "checks": {
+    "script_hash": true
+   },
+   "ok": true
   },
   {
    "id": "d04ca875eda43d3090fcf91c0f1bd8df6ea6619cdc886faf5f4a0d485cba59f1:funding:0",
@@ -655798,6 +655846,77 @@
    "details": {
     "witness_items": 51,
     "witness_bytes": 3856,
+    "model": "accepted",
+    "arrangements": 120,
+    "cutoff": 120,
+    "forgery_bits_spend": 80.09,
+    "t_lengths": [
+     56,
+     59,
+     59,
+     59,
+     59,
+     59,
+     59,
+     59,
+     59
+    ]
+   }
+  },
+  {
+   "id": "95e72348804fb172c1ee50afa4bb3a5eb5c073906bbecd709d384f5ba229d443:spend:0",
+   "txid": "95e72348804fb172c1ee50afa4bb3a5eb5c073906bbecd709d384f5ba229d443",
+   "kind": "spend",
+   "n": 0,
+   "mode": "segwit",
+   "layout": "p2wsh-pins",
+   "level": 80,
+   "D": [
+    56,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59
+   ],
+   "forgery_bits": 80.09,
+   "script_bytes": 1985,
+   "script_ops": 201,
+   "script_sha256": "774728ead5c69d268867d59090069d0b160efac760e9cba8a94dbd03fc05042b",
+   "height": 980036,
+   "block_hash": "0000000000000000000002134794c1375b99d1d8820f3c4d96ae9007a4141940",
+   "position": 2402,
+   "time": 1797198416,
+   "miner": {
+    "tag": "Mined by AntPool IRpv mmk3",
+    "pool": "AntPool"
+   },
+   "fee": 2000,
+   "vsize": 1060,
+   "out_value": 98000,
+   "value": 100000,
+   "fee_rate": 1.89,
+   "funding": {
+    "txid": "8a6e483a4d4c7450a297fcde36d8bf177ec2d386b7ffea05a68c6e442f4e5e94",
+    "vout": 0,
+    "height": 979187
+   },
+   "checks": {
+    "script_hash": true,
+    "relay": true,
+    "model": true,
+    "consensus": true,
+    "rebuilt": true,
+    "arrangements": true,
+    "t_lengths": true
+   },
+   "ok": true,
+   "details": {
+    "witness_items": 51,
+    "witness_bytes": 3855,
     "model": "accepted",
     "arrangements": 120,
     "cutoff": 120,
