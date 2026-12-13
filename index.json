@@ -1,45 +1,13 @@
 {
  "version": 1,
  "chain": "main",
- "updated": 1797141603,
+ "updated": 1797143356,
  "start_height": 978243,
  "tip": {
-  "height": 979928,
-  "hash": "00000000000000000001d94ef0897bf53c13059d0091da6c6d13b8c5f3fb08af"
+  "height": 979936,
+  "hash": "000000000000000000003f028501fc6ad4e120c49f40c372c6053b5e23723d8a"
  },
  "recent_blocks": [
-  [
-   979917,
-   "00000000000000000000a3cd7f11a49ea5a138b9a8bb6b4ae1bac49d83b3e94b"
-  ],
-  [
-   979918,
-   "00000000000000000001271f9b4b7edbb5e9edd181e9bfa80845640bfcac9020"
-  ],
-  [
-   979919,
-   "00000000000000000001f531de3fbff740e28284efccba2bbca5d9a677381750"
-  ],
-  [
-   979920,
-   "000000000000000000000838d719aab0da527bc4618d4b63d683e8d7cac99b32"
-  ],
-  [
-   979921,
-   "00000000000000000000104bb79ed21f48c62d129d4f26a92ab10673a4656d01"
-  ],
-  [
-   979922,
-   "00000000000000000000378244f078cf5bfd14ed0f8c47c6ef5db2e0924637f7"
-  ],
-  [
-   979923,
-   "0000000000000000000021d8dfa5d6f6eba94baa62125d19b5e8d8f1c1e96ad7"
-  ],
-  [
-   979924,
-   "000000000000000000010a2d43f48b391c67023d129b4ed7b028effa71e24ba1"
-  ],
   [
    979925,
    "0000000000000000000194d16ab586acdeabfb603fd866ecbe2cf35215a087c9"
@@ -55,6 +23,38 @@
   [
    979928,
    "00000000000000000001d94ef0897bf53c13059d0091da6c6d13b8c5f3fb08af"
+  ],
+  [
+   979929,
+   "0000000000000000000154015ed53348ec39d145d3f4838c49c0d53b2397a8b0"
+  ],
+  [
+   979930,
+   "000000000000000000019bd907a1c61ee8e38a8cdc28bee48bc420d9f4d37003"
+  ],
+  [
+   979931,
+   "00000000000000000001c60534e6f22f271c1619664e2fdda5011f35543e8519"
+  ],
+  [
+   979932,
+   "000000000000000000002171e2f555ccc4014dc1b5f4824ed93e23283c48af46"
+  ],
+  [
+   979933,
+   "00000000000000000000f938d3dbd079bf48771d563a96f9896653e96056e2a9"
+  ],
+  [
+   979934,
+   "00000000000000000000da8a7d5e633d193cde9222751105c633c7ddc59cd0ed"
+  ],
+  [
+   979935,
+   "00000000000000000001623925d7466994541ca2b2ad5ef79818757dbf39f65d"
+  ],
+  [
+   979936,
+   "000000000000000000003f028501fc6ad4e120c49f40c372c6053b5e23723d8a"
   ]
  ],
  "entries": [
@@ -653332,6 +653332,106 @@
    "details": {
     "witness_items": 45,
     "witness_bytes": 4339,
+    "model": "opcode 94 not modelled"
+   }
+  },
+  {
+   "id": "71de6f0a41e2481f9ff2040fadda24c144b49908e83b3a91ab89bec318beb15e:funding:0",
+   "txid": "71de6f0a41e2481f9ff2040fadda24c144b49908e83b3a91ab89bec318beb15e",
+   "kind": "funding",
+   "n": 0,
+   "mode": "segwit",
+   "layout": "unknown",
+   "level": null,
+   "D": [
+    55,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59
+   ],
+   "forgery_bits": null,
+   "script_bytes": 2686,
+   "script_ops": 201,
+   "script_sha256": "7722657977db7f60d5758656709ed835eef0e3e054e4dd8340879c8a7819b5e4",
+   "height": 979931,
+   "block_hash": "00000000000000000001c60534e6f22f271c1619664e2fdda5011f35543e8519",
+   "position": 151,
+   "time": 1797141883,
+   "miner": {
+    "tag": "{5/Foundry USA Pool #dropgold/",
+    "pool": "Foundry USA"
+   },
+   "fee": 441,
+   "vsize": 221,
+   "fee_rate": 2.0,
+   "value": 20000,
+   "out_value": 24053,
+   "spent_by": {
+    "txid": "c1b3bb020f85545dceac73c843369f5576564941c3b5e934abaeccb6e1e3953e",
+    "input": 0,
+    "height": 979936
+   },
+   "derived": true,
+   "details": {},
+   "checks": {
+    "script_hash": true
+   },
+   "ok": true
+  },
+  {
+   "id": "c1b3bb020f85545dceac73c843369f5576564941c3b5e934abaeccb6e1e3953e:spend:0",
+   "txid": "c1b3bb020f85545dceac73c843369f5576564941c3b5e934abaeccb6e1e3953e",
+   "kind": "spend",
+   "n": 0,
+   "mode": "segwit",
+   "layout": "unknown",
+   "level": null,
+   "D": [
+    55,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59
+   ],
+   "forgery_bits": null,
+   "script_bytes": 2686,
+   "script_ops": 201,
+   "script_sha256": "7722657977db7f60d5758656709ed835eef0e3e054e4dd8340879c8a7819b5e4",
+   "height": 979936,
+   "block_hash": "000000000000000000003f028501fc6ad4e120c49f40c372c6053b5e23723d8a",
+   "position": 721,
+   "time": 1797143027,
+   "miner": {
+    "tag": "/slush/",
+    "pool": "Braiins Pool"
+   },
+   "fee": 1147,
+   "vsize": 1265,
+   "out_value": 18853,
+   "value": 20000,
+   "fee_rate": 0.91,
+   "funding": {
+    "txid": "71de6f0a41e2481f9ff2040fadda24c144b49908e83b3a91ab89bec318beb15e",
+    "vout": 0,
+    "height": 979931
+   },
+   "checks": {
+    "script_hash": true,
+    "relay": true,
+    "model": false,
+    "consensus": true
+   },
+   "ok": false,
+   "details": {
+    "witness_items": 45,
+    "witness_bytes": 4337,
     "model": "opcode 94 not modelled"
    }
   }
