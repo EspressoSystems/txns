@@ -1,33 +1,13 @@
 {
  "version": 1,
  "chain": "main",
- "updated": 1797216692,
+ "updated": 1797217911,
  "start_height": 978243,
  "tip": {
-  "height": 980070,
-  "hash": "000000000000000000009bc3095cc4a2ab79f296628ee9eda5b876ae20339558"
+  "height": 980075,
+  "hash": "000000000000000000008a5f9cc6ac5a88eba59454a29d27458c1463c4b0d304"
  },
  "recent_blocks": [
-  [
-   980059,
-   "000000000000000000008d5ced6dcc5ca66e791b0cfceff17b798848dcccfaf0"
-  ],
-  [
-   980060,
-   "00000000000000000002147c76086adb567a8f7883187e8ca1e27b25afc3e3c1"
-  ],
-  [
-   980061,
-   "00000000000000000001ee44dab59dc90850cb9a22031b0a828ffaf15eb08570"
-  ],
-  [
-   980062,
-   "00000000000000000001ac89b413695edaf77578e568307c08bdb833ac237243"
-  ],
-  [
-   980063,
-   "00000000000000000000ac7ff7ab51e4472b1f906eb9035815ed788908b757c1"
-  ],
   [
    980064,
    "00000000000000000001c50804718810cb09804b0a9d0f702261e82e05b082e8"
@@ -55,6 +35,26 @@
   [
    980070,
    "000000000000000000009bc3095cc4a2ab79f296628ee9eda5b876ae20339558"
+  ],
+  [
+   980071,
+   "0000000000000000000025b4e86ff0d19f3b867154f8985b263fc3b244f2639a"
+  ],
+  [
+   980072,
+   "000000000000000000013351350e000cd738231e3ca55d94729e98c60e786693"
+  ],
+  [
+   980073,
+   "0000000000000000000158bef7dad51e929410b8f2b1eeb73ee0e3ec5cc3222b"
+  ],
+  [
+   980074,
+   "00000000000000000000ad7acafa6d4298c00769f200deaea0e08aa234738731"
+  ],
+  [
+   980075,
+   "000000000000000000008a5f9cc6ac5a88eba59454a29d27458c1463c4b0d304"
   ]
  ],
  "entries": [
@@ -208877,6 +208877,54 @@
     "txid": "cb9578f55885a6c8fbe29ef3806665d93db18648b74c895d560cabfdfc321c81",
     "input": 0,
     "height": 980063
+   },
+   "derived": true,
+   "details": {},
+   "checks": {
+    "script_hash": true
+   },
+   "ok": true
+  },
+  {
+   "id": "48c0d25fa37f59d21dfd47ca6a16c9383881859fb5701ab708bb371696c62349:funding:241",
+   "txid": "48c0d25fa37f59d21dfd47ca6a16c9383881859fb5701ab708bb371696c62349",
+   "kind": "funding",
+   "n": 241,
+   "mode": "segwit",
+   "layout": "p2wsh-pins",
+   "level": 64,
+   "D": [
+    58,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59
+   ],
+   "forgery_bits": 64.09,
+   "script_bytes": 1985,
+   "script_ops": 201,
+   "script_sha256": "f001e75bb607c0df929299dd6840f2fc68319aae3496a8103e6a24214eeb7438",
+   "height": 978998,
+   "block_hash": "000000000000000000019647306ee179f54282f7312b6eff816f7a999beca8a1",
+   "position": 1802,
+   "time": 1796552911,
+   "miner": {
+    "tag": "k| MARA Made in USA |v05",
+    "pool": "MARA Pool"
+   },
+   "fee": 29370,
+   "vsize": 19580,
+   "fee_rate": 1.5,
+   "value": 330,
+   "out_value": 170462,
+   "spent_by": {
+    "txid": "13be4df237ec8e3ae9d9d4abadc5ccc471dff25a4a7fd071fa71209527e18c2e",
+    "input": 0,
+    "height": 980075
    },
    "derived": true,
    "details": {},
@@ -656836,6 +656884,77 @@
     "witness_items": 48,
     "witness_bytes": 4533,
     "model": "opcode 94 not modelled"
+   }
+  },
+  {
+   "id": "13be4df237ec8e3ae9d9d4abadc5ccc471dff25a4a7fd071fa71209527e18c2e:spend:0",
+   "txid": "13be4df237ec8e3ae9d9d4abadc5ccc471dff25a4a7fd071fa71209527e18c2e",
+   "kind": "spend",
+   "n": 0,
+   "mode": "segwit",
+   "layout": "p2wsh-pins",
+   "level": 64,
+   "D": [
+    58,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59
+   ],
+   "forgery_bits": 64.09,
+   "script_bytes": 1985,
+   "script_ops": 201,
+   "script_sha256": "f001e75bb607c0df929299dd6840f2fc68319aae3496a8103e6a24214eeb7438",
+   "height": 980075,
+   "block_hash": "000000000000000000008a5f9cc6ac5a88eba59454a29d27458c1463c4b0d304",
+   "position": 9699,
+   "time": 1797217278,
+   "miner": {
+    "tag": "kSpiderPool/629/",
+    "pool": "SpiderPool"
+   },
+   "fee": 159,
+   "vsize": 1130,
+   "out_value": 1342,
+   "value": 330,
+   "fee_rate": 0.14,
+   "funding": {
+    "txid": "48c0d25fa37f59d21dfd47ca6a16c9383881859fb5701ab708bb371696c62349",
+    "vout": 241,
+    "height": 978998
+   },
+   "checks": {
+    "script_hash": true,
+    "relay": true,
+    "model": true,
+    "consensus": true,
+    "rebuilt": true,
+    "arrangements": true,
+    "t_lengths": true
+   },
+   "ok": true,
+   "details": {
+    "witness_items": 51,
+    "witness_bytes": 3857,
+    "model": "accepted",
+    "arrangements": 120,
+    "cutoff": 120,
+    "forgery_bits_spend": 64.09,
+    "t_lengths": [
+     58,
+     59,
+     59,
+     59,
+     59,
+     59,
+     59,
+     59,
+     59
+    ]
    }
   }
  ],
