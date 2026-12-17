@@ -1,17 +1,13 @@
 {
  "version": 1,
  "chain": "main",
- "updated": 1797494824,
+ "updated": 1797495949,
  "start_height": 978243,
  "tip": {
-  "height": 980527,
-  "hash": "0000000000000000000062971c1fd74f0e8bf74b0f3bf89ea113258deb0444e0"
+  "height": 980528,
+  "hash": "00000000000000000001db73500052b5382b9904460b10e07fa21a8c2016d900"
  },
  "recent_blocks": [
-  [
-   980516,
-   "00000000000000000000d867a2d510aa65ea54fe6b698438e01a84fb77e72446"
-  ],
   [
    980517,
    "00000000000000000000cd69cb589e4b32bf14a08330f62b6e8b213018847773"
@@ -55,6 +51,10 @@
   [
    980527,
    "0000000000000000000062971c1fd74f0e8bf74b0f3bf89ea113258deb0444e0"
+  ],
+  [
+   980528,
+   "00000000000000000001db73500052b5382b9904460b10e07fa21a8c2016d900"
   ]
  ],
  "entries": [
@@ -705043,6 +705043,53 @@
    }
   },
   {
+   "id": "f6c28579901c834253cc80fbfb571021d53169e6649e0aa61e77cb03557188e5:funding:0",
+   "txid": "f6c28579901c834253cc80fbfb571021d53169e6649e0aa61e77cb03557188e5",
+   "kind": "funding",
+   "n": 0,
+   "mode": "segwit",
+   "layout": "unknown",
+   "level": null,
+   "D": [
+    56,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59
+   ],
+   "forgery_bits": null,
+   "script_bytes": 2686,
+   "script_ops": 201,
+   "script_sha256": "506c93bf13cdc210c4e067fa254b9dc441a1b1bb2d062431d58561838e15c711",
+   "height": 980525,
+   "block_hash": "000000000000000000019ccf9b301f0d3264b03e469d1c8f1d8123ee9ea8c9eb",
+   "position": 998,
+   "time": 1797490670,
+   "miner": {
+    "tag": "/Foundry USA Pool #dropgold/#]",
+    "pool": "Foundry USA"
+   },
+   "fee": 1235,
+   "vsize": 1235,
+   "fee_rate": 1.0,
+   "value": 10000,
+   "out_value": 13992,
+   "spent_by": {
+    "txid": "d59103adcc568e439899c0551b6b749d1a3f0496c7b8e154b810564d720b049c",
+    "input": 0,
+    "height": 980528
+   },
+   "derived": true,
+   "details": {},
+   "checks": {
+    "script_hash": true
+   },
+   "ok": true
+  },
+  {
    "id": "f6c28579901c834253cc80fbfb571021d53169e6649e0aa61e77cb03557188e5:spend:0",
    "txid": "f6c28579901c834253cc80fbfb571021d53169e6649e0aa61e77cb03557188e5",
    "kind": "spend",
@@ -705092,6 +705139,59 @@
    "details": {
     "witness_items": 45,
     "witness_bytes": 4339,
+    "model": "opcode 94 not modelled"
+   }
+  },
+  {
+   "id": "d59103adcc568e439899c0551b6b749d1a3f0496c7b8e154b810564d720b049c:spend:0",
+   "txid": "d59103adcc568e439899c0551b6b749d1a3f0496c7b8e154b810564d720b049c",
+   "kind": "spend",
+   "n": 0,
+   "mode": "segwit",
+   "layout": "unknown",
+   "level": null,
+   "D": [
+    56,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59
+   ],
+   "forgery_bits": null,
+   "script_bytes": 2686,
+   "script_ops": 201,
+   "script_sha256": "506c93bf13cdc210c4e067fa254b9dc441a1b1bb2d062431d58561838e15c711",
+   "height": 980528,
+   "block_hash": "00000000000000000001db73500052b5382b9904460b10e07fa21a8c2016d900",
+   "position": 2001,
+   "time": 1797496034,
+   "miner": {
+    "tag": "/Foundry USA Pool #dropgold/C",
+    "pool": "Foundry USA"
+   },
+   "fee": 2384,
+   "vsize": 1191,
+   "out_value": 7616,
+   "value": 10000,
+   "fee_rate": 2.0,
+   "funding": {
+    "txid": "f6c28579901c834253cc80fbfb571021d53169e6649e0aa61e77cb03557188e5",
+    "vout": 0,
+    "height": 980525
+   },
+   "checks": {
+    "script_hash": true,
+    "relay": true,
+    "model": false,
+    "consensus": true
+   },
+   "ok": false,
+   "details": {
+    "witness_items": 45,
+    "witness_bytes": 4338,
     "model": "opcode 94 not modelled"
    }
   }
