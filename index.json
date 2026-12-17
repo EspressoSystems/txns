@@ -1,21 +1,13 @@
 {
  "version": 1,
  "chain": "main",
- "updated": 1797510807,
+ "updated": 1797512056,
  "start_height": 978243,
  "tip": {
-  "height": 980541,
-  "hash": "00000000000000000001362e62b443fcf2bf87879943dd0c0cd3fe1f7d4f3ab5"
+  "height": 980543,
+  "hash": "00000000000000000001b58bf27a20d697c88d09b8aa57b1281811e0cdcfd551"
  },
  "recent_blocks": [
-  [
-   980530,
-   "00000000000000000000e52948d5c940c00d5e9e78e7466c45d94f5b79f27c77"
-  ],
-  [
-   980531,
-   "00000000000000000000331b6ceb2ade88c24a9723fdd8300c4fcfe16c5703b5"
-  ],
   [
    980532,
    "00000000000000000000051f8b6e05fb2af64b97c8301939fbadbd9019e64866"
@@ -55,6 +47,14 @@
   [
    980541,
    "00000000000000000001362e62b443fcf2bf87879943dd0c0cd3fe1f7d4f3ab5"
+  ],
+  [
+   980542,
+   "0000000000000000000085573e7836538beeab714c839d8ed3c8fe2aacbd4a37"
+  ],
+  [
+   980543,
+   "00000000000000000001b58bf27a20d697c88d09b8aa57b1281811e0cdcfd551"
   ]
  ],
  "entries": [
@@ -61452,6 +61452,54 @@
     "txid": "9305666caa8bfc4ba6610eee2fff2230ce4a6d30d6568604174d3bfe988ad4f5",
     "input": 0,
     "height": 979498
+   },
+   "derived": true,
+   "details": {},
+   "checks": {
+    "script_hash": true
+   },
+   "ok": true
+  },
+  {
+   "id": "60586b5360eacd677dc53b1ab1a917bab391ca538d73a5deae4028e598647ac0:funding:11",
+   "txid": "60586b5360eacd677dc53b1ab1a917bab391ca538d73a5deae4028e598647ac0",
+   "kind": "funding",
+   "n": 11,
+   "mode": "segwit",
+   "layout": "p2wsh-pins",
+   "level": 80,
+   "D": [
+    56,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59
+   ],
+   "forgery_bits": 80.09,
+   "script_bytes": 1985,
+   "script_ops": 201,
+   "script_sha256": "1ca32d26da80e690b1c313cac65777981de9ed9a191c004c030309271a49d080",
+   "height": 978971,
+   "block_hash": "0000000000000000000139b1a2d1161c0af85deed0dbd65d0a936cc6f41c6656",
+   "position": 797,
+   "time": 1796532483,
+   "miner": {
+    "tag": "/Foundry USA Pool #dropgold/",
+    "pool": "Foundry USA"
+   },
+   "fee": 6573,
+   "vsize": 1565,
+   "fee_rate": 4.2,
+   "value": 5000,
+   "out_value": 60000,
+   "spent_by": {
+    "txid": "f0b7e88caa859d4dd34c5558ebe0452997a9aaace839828457522958405c5ec9",
+    "input": 0,
+    "height": 980543
    },
    "derived": true,
    "details": {},
@@ -705950,6 +705998,77 @@
     "witness_items": 45,
     "witness_bytes": 4338,
     "model": "opcode 94 not modelled"
+   }
+  },
+  {
+   "id": "f0b7e88caa859d4dd34c5558ebe0452997a9aaace839828457522958405c5ec9:spend:0",
+   "txid": "f0b7e88caa859d4dd34c5558ebe0452997a9aaace839828457522958405c5ec9",
+   "kind": "spend",
+   "n": 0,
+   "mode": "segwit",
+   "layout": "p2wsh-pins",
+   "level": 80,
+   "D": [
+    56,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59
+   ],
+   "forgery_bits": 80.09,
+   "script_bytes": 1985,
+   "script_ops": 201,
+   "script_sha256": "1ca32d26da80e690b1c313cac65777981de9ed9a191c004c030309271a49d080",
+   "height": 980543,
+   "block_hash": "00000000000000000001b58bf27a20d697c88d09b8aa57b1281811e0cdcfd551",
+   "position": 2314,
+   "time": 1797511897,
+   "miner": {
+    "tag": "Mined by AntPool970 dpwQ}",
+    "pool": "AntPool"
+   },
+   "fee": 1061,
+   "vsize": 1060,
+   "out_value": 3939,
+   "value": 5000,
+   "fee_rate": 1.0,
+   "funding": {
+    "txid": "60586b5360eacd677dc53b1ab1a917bab391ca538d73a5deae4028e598647ac0",
+    "vout": 11,
+    "height": 978971
+   },
+   "checks": {
+    "script_hash": true,
+    "relay": true,
+    "model": true,
+    "consensus": true,
+    "rebuilt": true,
+    "arrangements": true,
+    "t_lengths": true
+   },
+   "ok": true,
+   "details": {
+    "witness_items": 51,
+    "witness_bytes": 3856,
+    "model": "accepted",
+    "arrangements": 120,
+    "cutoff": 120,
+    "forgery_bits_spend": 80.09,
+    "t_lengths": [
+     56,
+     59,
+     59,
+     59,
+     59,
+     59,
+     59,
+     59,
+     59
+    ]
    }
   }
  ],
