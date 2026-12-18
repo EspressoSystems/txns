@@ -1,21 +1,13 @@
 {
  "version": 1,
  "chain": "main",
- "updated": 1797635002,
+ "updated": 1797638270,
  "start_height": 978243,
  "tip": {
-  "height": 980723,
-  "hash": "00000000000000000000dfb8f9a2037c36dd6ee7fc6f5d8bba8f009e2aab163c"
+  "height": 980725,
+  "hash": "00000000000000000001a721ac31aaa6b4e225cec6ee9e91a08a1b4f9a28ea3a"
  },
  "recent_blocks": [
-  [
-   980712,
-   "000000000000000000006acba19356ae3f73ae2ecd19abd9e873be37c8bbc0ae"
-  ],
-  [
-   980713,
-   "00000000000000000000b08efe9f285456d4d9461634261a039b7dfdf098bc37"
-  ],
   [
    980714,
    "0000000000000000000196e6a9a103c22e37cd9caa2a13c4c79be485979e9064"
@@ -55,6 +47,14 @@
   [
    980723,
    "00000000000000000000dfb8f9a2037c36dd6ee7fc6f5d8bba8f009e2aab163c"
+  ],
+  [
+   980724,
+   "00000000000000000001214dc12b267267f8931319eb944169989f0ac1bc89a6"
+  ],
+  [
+   980725,
+   "00000000000000000001a721ac31aaa6b4e225cec6ee9e91a08a1b4f9a28ea3a"
   ]
  ],
  "entries": [
@@ -726371,6 +726371,54 @@
    }
   },
   {
+   "id": "80597be0b210c8542488acc6c6912247488122c050de8e77a5e8bf8c72fd9e84:funding:0",
+   "txid": "80597be0b210c8542488acc6c6912247488122c050de8e77a5e8bf8c72fd9e84",
+   "kind": "funding",
+   "n": 0,
+   "mode": "segwit",
+   "layout": "unknown",
+   "level": null,
+   "D": [
+    56,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59
+   ],
+   "forgery_bits": null,
+   "script_bytes": 2036,
+   "script_ops": 201,
+   "script_sha256": "cb5b4574f53fcb9288243b86ff377fa83ad123d4a61efc209a3ca341d213822c",
+   "height": 980720,
+   "block_hash": "00000000000000000001687f8444cc5dcd9cb1d12ce40f5fc1dbe35fe8465bbf",
+   "position": 714,
+   "time": 1797634648,
+   "miner": {
+    "tag": "Mined by Luxor",
+    "pool": "Luxor"
+   },
+   "fee": 438,
+   "vsize": 153,
+   "fee_rate": 2.86,
+   "value": 20000,
+   "out_value": 21921730,
+   "spent_by": {
+    "txid": "0936aca47625084111003c793bb899538496aa71f3aeb0c7175e82c51ff153ce",
+    "input": 0,
+    "height": 980725
+   },
+   "derived": true,
+   "details": {},
+   "checks": {
+    "script_hash": true
+   },
+   "ok": true
+  },
+  {
    "id": "03dc78b894109dde9eefe2125eba21f273f92da906354d72306419ee61583e0e:spend:0",
    "txid": "03dc78b894109dde9eefe2125eba21f273f92da906354d72306419ee61583e0e",
    "kind": "spend",
@@ -726652,6 +726700,60 @@
      59,
      59
     ]
+   }
+  },
+  {
+   "id": "0936aca47625084111003c793bb899538496aa71f3aeb0c7175e82c51ff153ce:spend:0",
+   "txid": "0936aca47625084111003c793bb899538496aa71f3aeb0c7175e82c51ff153ce",
+   "kind": "spend",
+   "n": 0,
+   "mode": "segwit",
+   "layout": "unknown",
+   "level": null,
+   "D": [
+    56,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59
+   ],
+   "forgery_bits": null,
+   "script_bytes": 2036,
+   "script_ops": 201,
+   "script_sha256": "cb5b4574f53fcb9288243b86ff377fa83ad123d4a61efc209a3ca341d213822c",
+   "height": 980725,
+   "block_hash": "00000000000000000001a721ac31aaa6b4e225cec6ee9e91a08a1b4f9a28ea3a",
+   "position": 2168,
+   "time": 1797638207,
+   "miner": {
+    "tag": "/Trustpool/,",
+    "pool": null
+   },
+   "fee": 2154,
+   "vsize": 1077,
+   "out_value": 17846,
+   "value": 20000,
+   "fee_rate": 2.0,
+   "funding": {
+    "txid": "80597be0b210c8542488acc6c6912247488122c050de8e77a5e8bf8c72fd9e84",
+    "vout": 0,
+    "height": 980720
+   },
+   "checks": {
+    "script_hash": true,
+    "relay": true,
+    "model": false,
+    "consensus": true
+   },
+   "ok": false,
+   "details": {
+    "witness_items": 50,
+    "witness_bytes": 3874,
+    "model": "opcode 94 not modelled"
    }
   }
  ],
