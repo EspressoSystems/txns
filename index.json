@@ -1,29 +1,13 @@
 {
  "version": 1,
  "chain": "main",
- "updated": 1797650120,
+ "updated": 1797651057,
  "start_height": 978243,
  "tip": {
-  "height": 980738,
-  "hash": "0000000000000000000164e8daeb6113d244d58212f7b09c07d29c8b0489df71"
+  "height": 980742,
+  "hash": "00000000000000000001b6264cdf68a1b179b80dcaf8d7a4b1f44bbbbdff1b32"
  },
  "recent_blocks": [
-  [
-   980727,
-   "00000000000000000001ac391842b1ad9265e12316b22abc7e4920b6a8d02288"
-  ],
-  [
-   980728,
-   "00000000000000000000fb9d033c943cdb39d7e3025d08138f59635fb370adda"
-  ],
-  [
-   980729,
-   "00000000000000000000e8fcf9f81707cc38a23dacf82c8c5c49c050fd2bbdc9"
-  ],
-  [
-   980730,
-   "00000000000000000001d62a1ea4b4ac45e8a3b11d98af5e26e3cf2df8af57df"
-  ],
   [
    980731,
    "00000000000000000001319f1e0b3739be81d2de3e8e3561493caf11a3c05265"
@@ -55,6 +39,22 @@
   [
    980738,
    "0000000000000000000164e8daeb6113d244d58212f7b09c07d29c8b0489df71"
+  ],
+  [
+   980739,
+   "000000000000000000014421666c614cb2203e439c84ac87b7fac77cc45cabf7"
+  ],
+  [
+   980740,
+   "00000000000000000000219c79638c347c4e2150d84128abc6fb08f27772c9d1"
+  ],
+  [
+   980741,
+   "000000000000000000018eca866b4e01dd33864f2441f4103f73e226a8771069"
+  ],
+  [
+   980742,
+   "00000000000000000001b6264cdf68a1b179b80dcaf8d7a4b1f44bbbbdff1b32"
   ]
  ],
  "entries": [
@@ -76236,6 +76236,54 @@
     "txid": "9dbb98b434a0e6ce039a66c3194cb6adcaccfab84563b2b9e8907a997ea1a8d8",
     "input": 0,
     "height": 980018
+   },
+   "derived": true,
+   "details": {},
+   "checks": {
+    "script_hash": true
+   },
+   "ok": true
+  },
+  {
+   "id": "d4602ee81d73a2512371858659cb0e13760791d5d7ae556e078026dc5756e4b5:funding:0",
+   "txid": "d4602ee81d73a2512371858659cb0e13760791d5d7ae556e078026dc5756e4b5",
+   "kind": "funding",
+   "n": 0,
+   "mode": "segwit",
+   "layout": "p2wsh-pins",
+   "level": 80,
+   "D": [
+    56,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59
+   ],
+   "forgery_bits": 80.09,
+   "script_bytes": 1985,
+   "script_ops": 201,
+   "script_sha256": "10ec98a669dbec46c5ae7e7aefd9ac1f9356c805a0d5c4cd5f41fd92d0de181a",
+   "height": 978972,
+   "block_hash": "00000000000000000001d183627f3a27de541de67e339009051a0c82c32d9907",
+   "position": 786,
+   "time": 1796532989,
+   "miner": {
+    "tag": "/Foundry USA Pool #dropgold/K",
+    "pool": "Foundry USA"
+   },
+   "fee": 773,
+   "vsize": 206,
+   "fee_rate": 3.75,
+   "value": 5000,
+   "out_value": 5000,
+   "spent_by": {
+    "txid": "182c645b54c1084460bc88a2fdb6a8ad709fb753c2fecb2ca5f4b78fbaf8da36",
+    "input": 0,
+    "height": 980740
    },
    "derived": true,
    "details": {},
@@ -727430,6 +727478,77 @@
     "witness_items": 45,
     "witness_bytes": 4339,
     "model": "opcode 94 not modelled"
+   }
+  },
+  {
+   "id": "182c645b54c1084460bc88a2fdb6a8ad709fb753c2fecb2ca5f4b78fbaf8da36:spend:0",
+   "txid": "182c645b54c1084460bc88a2fdb6a8ad709fb753c2fecb2ca5f4b78fbaf8da36",
+   "kind": "spend",
+   "n": 0,
+   "mode": "segwit",
+   "layout": "p2wsh-pins",
+   "level": 80,
+   "D": [
+    56,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59
+   ],
+   "forgery_bits": 80.09,
+   "script_bytes": 1985,
+   "script_ops": 201,
+   "script_sha256": "10ec98a669dbec46c5ae7e7aefd9ac1f9356c805a0d5c4cd5f41fd92d0de181a",
+   "height": 980740,
+   "block_hash": "00000000000000000000219c79638c347c4e2150d84128abc6fb08f27772c9d1",
+   "position": 2135,
+   "time": 1797650220,
+   "miner": {
+    "tag": "/ViaBTC/Mined by dimadb/,",
+    "pool": "ViaBTC"
+   },
+   "fee": 224,
+   "vsize": 1115,
+   "out_value": 4776,
+   "value": 5000,
+   "fee_rate": 0.2,
+   "funding": {
+    "txid": "d4602ee81d73a2512371858659cb0e13760791d5d7ae556e078026dc5756e4b5",
+    "vout": 0,
+    "height": 978972
+   },
+   "checks": {
+    "script_hash": true,
+    "relay": true,
+    "model": true,
+    "consensus": true,
+    "rebuilt": true,
+    "arrangements": true,
+    "t_lengths": true
+   },
+   "ok": true,
+   "details": {
+    "witness_items": 51,
+    "witness_bytes": 3855,
+    "model": "accepted",
+    "arrangements": 120,
+    "cutoff": 120,
+    "forgery_bits_spend": 80.09,
+    "t_lengths": [
+     56,
+     59,
+     59,
+     59,
+     59,
+     59,
+     59,
+     59,
+     59
+    ]
    }
   }
  ],
