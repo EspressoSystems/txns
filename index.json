@@ -1,29 +1,13 @@
 {
  "version": 1,
  "chain": "main",
- "updated": 1797686886,
+ "updated": 1797689237,
  "start_height": 978243,
  "tip": {
-  "height": 980800,
-  "hash": "0000000000000000000081946f9e07170e4be595c861e9ebcff4dd60c4690fde"
+  "height": 980804,
+  "hash": "000000000000000000009267d9d98d3e7ba9daa258aad41e0afc9138a8106c79"
  },
  "recent_blocks": [
-  [
-   980789,
-   "00000000000000000000ad4d949a2fb5d6064ee5e21a074f9cf34e647c963ce7"
-  ],
-  [
-   980790,
-   "000000000000000000020507fd14f0d397c01057dbc5322cb29ec48643602869"
-  ],
-  [
-   980791,
-   "00000000000000000001249b6676395aac584c57e9d7c86f38879b961a2f2e64"
-  ],
-  [
-   980792,
-   "000000000000000000011c4c1e23474d4f5304081bb5efa04206c7daa6201339"
-  ],
   [
    980793,
    "0000000000000000000083c6e68740e0c688956b6dc6d9b3fd00b8fb910eaebf"
@@ -55,6 +39,22 @@
   [
    980800,
    "0000000000000000000081946f9e07170e4be595c861e9ebcff4dd60c4690fde"
+  ],
+  [
+   980801,
+   "0000000000000000000136ffa2d1fd134d0d772347eeb7558e1c7093bc992c58"
+  ],
+  [
+   980802,
+   "00000000000000000000f603a59b7f0396ccb7437748016ff28ae4f42ae5b1ed"
+  ],
+  [
+   980803,
+   "00000000000000000001798e59f802da4fa5e011c73b4a02ff0abb9f38663a7a"
+  ],
+  [
+   980804,
+   "000000000000000000009267d9d98d3e7ba9daa258aad41e0afc9138a8106c79"
   ]
  ],
  "entries": [
@@ -733232,6 +733232,125 @@
     "txid": "05b87f41db6b3640417d7fd3c4307aa74f4b416b673398aa9cd3b1d912317e20",
     "vout": 0,
     "height": 979112
+   },
+   "checks": {
+    "script_hash": true,
+    "relay": true,
+    "model": true,
+    "consensus": true,
+    "rebuilt": true,
+    "arrangements": true,
+    "t_lengths": true
+   },
+   "ok": true,
+   "details": {
+    "witness_items": 51,
+    "witness_bytes": 3855,
+    "model": "accepted",
+    "arrangements": 120,
+    "cutoff": 120,
+    "forgery_bits_spend": 80.09,
+    "t_lengths": [
+     56,
+     59,
+     59,
+     59,
+     59,
+     59,
+     59,
+     59,
+     59
+    ]
+   }
+  },
+  {
+   "id": "b7f692a73ef785b2ba86c0da61279145270115a93c290224ad5d5ff6f39f7013:funding:1",
+   "txid": "b7f692a73ef785b2ba86c0da61279145270115a93c290224ad5d5ff6f39f7013",
+   "kind": "funding",
+   "n": 1,
+   "mode": "segwit",
+   "layout": "p2wsh-pins",
+   "level": 80,
+   "D": [
+    56,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59
+   ],
+   "forgery_bits": 80.09,
+   "script_bytes": 1985,
+   "script_ops": 201,
+   "script_sha256": "de07fff8195d0c7ad252319dfc8ee899c7ee730c509e7fae00122374bf4e4b71",
+   "height": 980800,
+   "block_hash": "0000000000000000000081946f9e07170e4be595c861e9ebcff4dd60c4690fde",
+   "position": 1113,
+   "time": 1797686486,
+   "miner": {
+    "tag": "&kSpiderPool/629/ 1_`1",
+    "pool": "SpiderPool"
+   },
+   "fee": 364,
+   "vsize": 364,
+   "fee_rate": 1.0,
+   "value": 1500,
+   "out_value": 1830,
+   "spent_by": {
+    "txid": "3c4eb277a6e1460967e22a6105afe100060d72302dcf77843eb3ecffa569dea2",
+    "input": 0,
+    "height": 980802
+   },
+   "derived": true,
+   "details": {},
+   "checks": {
+    "script_hash": true
+   },
+   "ok": true
+  },
+  {
+   "id": "3c4eb277a6e1460967e22a6105afe100060d72302dcf77843eb3ecffa569dea2:spend:0",
+   "txid": "3c4eb277a6e1460967e22a6105afe100060d72302dcf77843eb3ecffa569dea2",
+   "kind": "spend",
+   "n": 0,
+   "mode": "segwit",
+   "layout": "p2wsh-pins",
+   "level": 80,
+   "D": [
+    56,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59
+   ],
+   "forgery_bits": 80.09,
+   "script_bytes": 1985,
+   "script_ops": 201,
+   "script_sha256": "de07fff8195d0c7ad252319dfc8ee899c7ee730c509e7fae00122374bf4e4b71",
+   "height": 980802,
+   "block_hash": "00000000000000000000f603a59b7f0396ccb7437748016ff28ae4f42ae5b1ed",
+   "position": 3327,
+   "time": 1797688718,
+   "miner": {
+    "tag": "/Foundry USA Pool #dropgold/",
+    "pool": "Foundry USA"
+   },
+   "fee": 1080,
+   "vsize": 1072,
+   "out_value": 420,
+   "value": 1500,
+   "fee_rate": 1.01,
+   "funding": {
+    "txid": "b7f692a73ef785b2ba86c0da61279145270115a93c290224ad5d5ff6f39f7013",
+    "vout": 1,
+    "height": 980800
    },
    "checks": {
     "script_hash": true,
