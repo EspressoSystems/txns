@@ -1,25 +1,13 @@
 {
  "version": 1,
  "chain": "main",
- "updated": 1798363406,
+ "updated": 1798364990,
  "start_height": 978243,
  "tip": {
-  "height": 981817,
-  "hash": "0000000000000000000155c2f98f77c2d760c2d3b8c7e4d28ecbe653f590daa2"
+  "height": 981820,
+  "hash": "0000000000000000000233078e8a1cb942bbbf82ddc074619f30b7aef1004042"
  },
  "recent_blocks": [
-  [
-   981806,
-   "000000000000000000013cbd419190fa581d856e0ebeb18c42f30028d5a5efd8"
-  ],
-  [
-   981807,
-   "000000000000000000016cbc8396f7d6d8a19e10e96a839afd2d62475394b71c"
-  ],
-  [
-   981808,
-   "00000000000000000001b1adcef2e0b86e1ae4112dd4045ff829adcbb0046983"
-  ],
   [
    981809,
    "00000000000000000001b79aa3343116edfeba9e16038bf07ff88a01abd5265f"
@@ -55,6 +43,18 @@
   [
    981817,
    "0000000000000000000155c2f98f77c2d760c2d3b8c7e4d28ecbe653f590daa2"
+  ],
+  [
+   981818,
+   "0000000000000000000035a53e8e84a523ab6bbdcdf3132ff464e5dd318f1241"
+  ],
+  [
+   981819,
+   "0000000000000000000211705134b5b775ac75e359679c1379b8dd0ba70b4fd4"
+  ],
+  [
+   981820,
+   "0000000000000000000233078e8a1cb942bbbf82ddc074619f30b7aef1004042"
   ]
  ],
  "entries": [
@@ -239269,6 +239269,54 @@
     "txid": "7f164d71d383ff207014a77e08c5ce74f10f50c303fe5b58bf4dd7332cf0ddcf",
     "input": 0,
     "height": 979300
+   },
+   "derived": true,
+   "details": {},
+   "checks": {
+    "script_hash": true
+   },
+   "ok": true
+  },
+  {
+   "id": "2d8f878bcff00d8076a56086f29ae54b294bfd9d9364a52bd79fb08c9e3e0d26:funding:42",
+   "txid": "2d8f878bcff00d8076a56086f29ae54b294bfd9d9364a52bd79fb08c9e3e0d26",
+   "kind": "funding",
+   "n": 42,
+   "mode": "segwit",
+   "layout": "p2wsh-pins",
+   "level": 80,
+   "D": [
+    56,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59
+   ],
+   "forgery_bits": 80.09,
+   "script_bytes": 1985,
+   "script_ops": 201,
+   "script_sha256": "42157eac2ed8cfafdac14d881784a13407c824acee9df0b5a665909a6c2e6b8f",
+   "height": 979001,
+   "block_hash": "000000000000000000008070a02e58ad61c1f99886d00621e34a763c10ec5b42",
+   "position": 1502,
+   "time": 1796554134,
+   "miner": {
+    "tag": "k| MARA Made in USA |v05",
+    "pool": "MARA Pool"
+   },
+   "fee": 11243,
+   "vsize": 7495,
+   "fee_rate": 1.5,
+   "value": 1500,
+   "out_value": 82500,
+   "spent_by": {
+    "txid": "44f584740909c0b1901926f4b0507405fd303ed060c1f0b6eb4aad844f8447cc",
+    "input": 0,
+    "height": 981818
    },
    "derived": true,
    "details": {},
@@ -751729,6 +751777,77 @@
    "details": {
     "witness_items": 51,
     "witness_bytes": 3856,
+    "model": "accepted",
+    "arrangements": 120,
+    "cutoff": 120,
+    "forgery_bits_spend": 80.09,
+    "t_lengths": [
+     56,
+     59,
+     59,
+     59,
+     59,
+     59,
+     59,
+     59,
+     59
+    ]
+   }
+  },
+  {
+   "id": "44f584740909c0b1901926f4b0507405fd303ed060c1f0b6eb4aad844f8447cc:spend:0",
+   "txid": "44f584740909c0b1901926f4b0507405fd303ed060c1f0b6eb4aad844f8447cc",
+   "kind": "spend",
+   "n": 0,
+   "mode": "segwit",
+   "layout": "p2wsh-pins",
+   "level": 80,
+   "D": [
+    56,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59
+   ],
+   "forgery_bits": 80.09,
+   "script_bytes": 1985,
+   "script_ops": 201,
+   "script_sha256": "42157eac2ed8cfafdac14d881784a13407c824acee9df0b5a665909a6c2e6b8f",
+   "height": 981818,
+   "block_hash": "0000000000000000000035a53e8e84a523ab6bbdcdf3132ff464e5dd318f1241",
+   "position": 1544,
+   "time": 1798363484,
+   "miner": {
+    "tag": "Mined by AntPool",
+    "pool": "AntPool"
+   },
+   "fee": 1061,
+   "vsize": 1060,
+   "out_value": 439,
+   "value": 1500,
+   "fee_rate": 1.0,
+   "funding": {
+    "txid": "2d8f878bcff00d8076a56086f29ae54b294bfd9d9364a52bd79fb08c9e3e0d26",
+    "vout": 42,
+    "height": 979001
+   },
+   "checks": {
+    "script_hash": true,
+    "relay": true,
+    "model": true,
+    "consensus": true,
+    "rebuilt": true,
+    "arrangements": true,
+    "t_lengths": true
+   },
+   "ok": true,
+   "details": {
+    "witness_items": 51,
+    "witness_bytes": 3855,
     "model": "accepted",
     "arrangements": 120,
     "cutoff": 120,
