@@ -1,29 +1,13 @@
 {
  "version": 1,
  "chain": "main",
- "updated": 1798689217,
+ "updated": 1798692917,
  "start_height": 978243,
  "tip": {
-  "height": 982397,
-  "hash": "000000000000000000016e683393c81a0050187516ee86dd6b156919e8c14f62"
+  "height": 982401,
+  "hash": "0000000000000000000215000e2c92a30b211ae7e46a8d2bcad199569fca40b1"
  },
  "recent_blocks": [
-  [
-   982386,
-   "000000000000000000004b7161b794b4b76d4a44210ce8886af6abacf6b4369b"
-  ],
-  [
-   982387,
-   "00000000000000000001d502d4774bb7922f221c3adce281037eb92b0d5f18f6"
-  ],
-  [
-   982388,
-   "00000000000000000000d36d2f2309cea200756ea1b173e50fde4655f59cd399"
-  ],
-  [
-   982389,
-   "00000000000000000000bdd8fd4a96c03ce6e4b401cfddc835aab3361b901bed"
-  ],
   [
    982390,
    "0000000000000000000231d43859f271bdd1ffa65d89436902c2f83c4c3a4024"
@@ -55,6 +39,22 @@
   [
    982397,
    "000000000000000000016e683393c81a0050187516ee86dd6b156919e8c14f62"
+  ],
+  [
+   982398,
+   "00000000000000000000c9d8f847b1a0cc51eb6d3233a118a53c1f226bceb8f7"
+  ],
+  [
+   982399,
+   "000000000000000000007e424bef7f399dfd8c15da61e0d4386e6481436540e1"
+  ],
+  [
+   982400,
+   "000000000000000000006be893cbc9fc3284db19d178ab25e2381f4b54b7547f"
+  ],
+  [
+   982401,
+   "0000000000000000000215000e2c92a30b211ae7e46a8d2bcad199569fca40b1"
   ]
  ],
  "entries": [
@@ -27597,6 +27597,54 @@
     "txid": "558211d756e070bd69788293e604e49b0d45d385b47d4a15c95b3b620328088a",
     "input": 0,
     "height": 979153
+   },
+   "derived": true,
+   "details": {},
+   "checks": {
+    "script_hash": true
+   },
+   "ok": true
+  },
+  {
+   "id": "f9495916c01a86eabd1551d605e74f2043f0bd78133e57be173d748cbc442579:funding:0",
+   "txid": "f9495916c01a86eabd1551d605e74f2043f0bd78133e57be173d748cbc442579",
+   "kind": "funding",
+   "n": 0,
+   "mode": "segwit",
+   "layout": "p2wsh-pins",
+   "level": 80,
+   "D": [
+    56,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59
+   ],
+   "forgery_bits": 80.09,
+   "script_bytes": 1985,
+   "script_ops": 201,
+   "script_sha256": "34180dfa8ef9a3b344cf33b3df935b21ecb753209108d278a264557c6e6c225b",
+   "height": 978931,
+   "block_hash": "0000000000000000000083e202998c360363fbabcaf50d23f7bba67f8bf57d20",
+   "position": 1400,
+   "time": 1796503936,
+   "miner": {
+    "tag": "Sv2/MARA",
+    "pool": null
+   },
+   "fee": 1515,
+   "vsize": 505,
+   "fee_rate": 3.0,
+   "value": 11346,
+   "out_value": 11346,
+   "spent_by": {
+    "txid": "d21a51c7bd9e513efd2633d9c19bcb0f0c04896e3bea8f2e744270e5e21534c7",
+    "input": 0,
+    "height": 982399
    },
    "derived": true,
    "details": {},
@@ -752382,6 +752430,77 @@
     "witness_items": 45,
     "witness_bytes": 4339,
     "model": "opcode 94 not modelled"
+   }
+  },
+  {
+   "id": "d21a51c7bd9e513efd2633d9c19bcb0f0c04896e3bea8f2e744270e5e21534c7:spend:0",
+   "txid": "d21a51c7bd9e513efd2633d9c19bcb0f0c04896e3bea8f2e744270e5e21534c7",
+   "kind": "spend",
+   "n": 0,
+   "mode": "segwit",
+   "layout": "p2wsh-pins",
+   "level": 80,
+   "D": [
+    56,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59
+   ],
+   "forgery_bits": 80.09,
+   "script_bytes": 1985,
+   "script_ops": 201,
+   "script_sha256": "34180dfa8ef9a3b344cf33b3df935b21ecb753209108d278a264557c6e6c225b",
+   "height": 982399,
+   "block_hash": "000000000000000000007e424bef7f399dfd8c15da61e0d4386e6481436540e1",
+   "position": 2301,
+   "time": 1798690801,
+   "miner": {
+    "tag": "Mined by Luxor A-oo",
+    "pool": "Luxor"
+   },
+   "fee": 216,
+   "vsize": 1072,
+   "out_value": 11130,
+   "value": 11346,
+   "fee_rate": 0.2,
+   "funding": {
+    "txid": "f9495916c01a86eabd1551d605e74f2043f0bd78133e57be173d748cbc442579",
+    "vout": 0,
+    "height": 978931
+   },
+   "checks": {
+    "script_hash": true,
+    "relay": true,
+    "model": true,
+    "consensus": true,
+    "rebuilt": true,
+    "arrangements": true,
+    "t_lengths": true
+   },
+   "ok": true,
+   "details": {
+    "witness_items": 51,
+    "witness_bytes": 3855,
+    "model": "accepted",
+    "arrangements": 120,
+    "cutoff": 120,
+    "forgery_bits_spend": 80.09,
+    "t_lengths": [
+     56,
+     59,
+     59,
+     59,
+     59,
+     59,
+     59,
+     59,
+     59
+    ]
    }
   }
  ],
